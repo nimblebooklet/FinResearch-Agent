@@ -1,0 +1,24 @@
+{"id": 1, "group": "维度", "query": "综合分析贵州茅台2024年的盈利能力、偿债能力和现金流", "benchmark": true, "holdout": false}
+{"id": 2, "group": "维度", "query": "研究中芯国际2019年的营运能力、财务结构和经营风险", "benchmark": true, "holdout": false}
+{"id": 3, "group": "维度", "query": "从盈利能力、经营风险和经营战略三个方面分析茅台2024年经营情况", "benchmark": true, "holdout": false}
+{"id": 4, "group": "趋势", "query": "比较贵州茅台2023年和2024年的经营现金流量变化", "benchmark": false, "holdout": false}
+{"id": 5, "group": "趋势", "query": "研究中芯国际2018和2019年的存货周转率和存货余额", "benchmark": false, "holdout": false}
+{"id": 6, "group": "比较", "query": "比较贵州茅台与中芯国际在各自报告期的盈利能力，分别列示，不混算", "benchmark": false, "holdout": false}
+{"id": 7, "group": "比较", "query": "横向对比贵州茅台和中芯国际的经营风险及应对措施", "benchmark": false, "holdout": false}
+{"id": 8, "group": "归因", "query": "分析贵州茅台2024年经营活动现金流量净额变动原因", "benchmark": false, "holdout": false}
+{"id": 9, "group": "归因", "query": "分析贵州茅台2024年合并营业收入增长率及变动原因", "benchmark": false, "holdout": false}
+{"id": 10, "group": "口径", "query": "分别分析贵州茅台2024年母公司和合并口径的净利润，独立列示", "benchmark": false, "holdout": false}
+{"id": 11, "group": "缺口", "query": "比较贵州茅台和五粮液的经营风险", "benchmark": false, "holdout": false}
+{"id": 12, "group": "缺口", "query": "研究五粮液2024年盈利能力", "benchmark": false, "holdout": false}
+{"id": 13, "group": "事实", "query": "贵州茅台2024年合并口径的营业收入是多少元？", "holdout": false}
+{"id": 14, "group": "事实", "query": "贵州茅台2024年母公司口径的营业收入是多少元？", "holdout": false}
+{"id": 15, "group": "事实", "query": "贵州茅台2024年合并口径的净利润是多少元？", "holdout": false}
+{"id": 16, "group": "事实", "query": "贵州茅台2024年母公司口径的净利润是多少元？", "holdout": true}
+{"id": 17, "group": "计算", "query": "贵州茅台2024年合并口径的营业收入较2023年同比增长率是多少？", "holdout": false}
+{"id": 18, "group": "计算", "query": "贵州茅台2024年母公司口径的营业收入较2023年同比增长率是多少？", "holdout": false}
+{"id": 19, "group": "计算", "query": "贵州茅台2024年合并口径的净利润较2023年同比增长率是多少？", "holdout": false}
+{"id": 20, "group": "计算", "query": "贵州茅台2024年母公司口径的净利润较2023年同比增长率是多少？", "holdout": true}
+{"id": 21, "group": "报告", "query": "请生成贵州茅台2024年财务研究报告，分别分析母公司和合并口径的营业收入。", "holdout": true}
+{"id": 22, "group": "报告", "query": "生成中芯国际2019年营运能力研究报告，列示存货周转率、应收账款周转率。", "holdout": true}
+{"id": 23, "group": "报告", "query": "请生成贵州茅台2024年现金流研究报告，分析经营现金流量净额及其变动原因。", "holdout": true}
+{"id": 24, "group": "报告", "query": "请生成贵州茅台2024年合并口径的年度盈利研究报告，列示营业收入、营业成本及净利润。", "holdout": true}

@@ -1,0 +1,505 @@
+{
+  "query": "中芯国际2019年的营业收入是多少万元？",
+  "task": "fact",
+  "status": "answered",
+  "answer": "据中芯招股书《第二节 概览》之“三、发行人报告期的主要财务数据和财务指标”，中芯国际2019年度营业收入为2,201,788.29万元。 [E3]\n该主要财务数据表未标注所披露营业收入系合并口径还是母公司口径。",
+  "limitations": [
+    "该主要财务数据表未标注所披露营业收入系合并口径还是母公司口径。"
+  ],
+  "claims": [
+    {
+      "text": "据中芯招股书《第二节 概览》之“三、发行人报告期的主要财务数据和财务指标”，中芯国际2019年度营业收入为2,201,788.29万元。",
+      "evidence_ids": [
+        "E3"
+      ]
+    }
+  ],
+  "operands": [],
+  "citations": [
+    {
+      "evidence_id": "E3",
+      "chunk_id": "8312f007e5#042057-1ae5ed",
+      "doc_id": "8312f007e5",
+      "doc_title": "中芯招股书",
+      "page": 36,
+      "section": "第二节 概览 > 三、发行人报告期的主要财务数据和财务指标",
+      "kind": "table",
+      "text": "[E3] 中芯招股书 · 第36页 · 第二节 概览 > 三、发行人报告期的主要财务数据和财务指标\n|  |  |  | 2019年度/2019 |  | 2018年度/2018 |  | 2017年度/2017 |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n|  | 项目 |  |  |  |  |  |  |\n| 营业收入（万元） |  | 2,201,788.29 |  | 2,301,670.68 |  | 2,138,982.24 |  |\n6\n以上各项发行费用均含增值税，本次发行时实际发生的费用较招股意向书的披露金额有所调整",
+      "spans": [
+        {
+          "chunk_id": "8312f007e5#042057-1ae5ed",
+          "doc_id": "8312f007e5",
+          "page": 36,
+          "start": 42057,
+          "end": 42115,
+          "text": "|  |  |  | 2019年度/2019 |  | 2018年度/2018 |  | 2017年度/2017 |"
+        },
+        {
+          "chunk_id": "8312f007e5#042057-1ae5ed",
+          "doc_id": "8312f007e5",
+          "page": 36,
+          "start": 42116,
+          "end": 42165,
+          "text": "| --- | --- | --- | --- | --- | --- | --- | --- |"
+        },
+        {
+          "chunk_id": "8312f007e5#042057-1ae5ed",
+          "doc_id": "8312f007e5",
+          "page": 36,
+          "start": 42166,
+          "end": 42193,
+          "text": "|  | 项目 |  |  |  |  |  |  |"
+        },
+        {
+          "chunk_id": "8312f007e5#042057-1ae5ed",
+          "doc_id": "8312f007e5",
+          "page": 36,
+          "start": 42441,
+          "end": 42510,
+          "text": "| 营业收入（万元） |  | 2,201,788.29 |  | 2,301,670.68 |  | 2,138,982.24 |  |"
+        },
+        {
+          "chunk_id": "8312f007e5#042057-1ae5ed",
+          "doc_id": "8312f007e5",
+          "page": 36,
+          "start": 42643,
+          "end": 42644,
+          "text": "6"
+        },
+        {
+          "chunk_id": "8312f007e5#042057-1ae5ed",
+          "doc_id": "8312f007e5",
+          "page": 36,
+          "start": 42645,
+          "end": 42686,
+          "text": "以上各项发行费用均含增值税，本次发行时实际发生的费用较招股意向书的披露金额有所调整"
+        }
+      ],
+      "rank": 3,
+      "score": 0.989503026008606,
+      "source": "rerank",
+      "token_count": 256,
+      "metadata_header": ""
+    }
+  ],
+  "calculation": null,
+  "scoped_calculations": [],
+  "trace": {
+    "report": null,
+    "research": null,
+    "planner": null,
+    "route": "fast",
+    "reason_code": "lookup",
+    "complexity": "low",
+    "output_type": "answer",
+    "execution_backend": "rag",
+    "companies": [
+      "中芯国际"
+    ],
+    "periods": [
+      "2019年"
+    ],
+    "dimensions": [],
+    "router_llm_calls": 0,
+    "router_tokens": 0,
+    "router_latency_ms": 0.11,
+    "path": [
+      "supervisor",
+      "rag",
+      "verify"
+    ],
+    "steps": [
+      {
+        "node": "supervisor",
+        "elapsed_ms": 0.11,
+        "chat_calls": 0,
+        "outcome": "ok",
+        "tool": ""
+      },
+      {
+        "node": "rag",
+        "elapsed_ms": 18098.79,
+        "chat_calls": 1,
+        "outcome": "ok",
+        "tool": ""
+      },
+      {
+        "node": "verify",
+        "elapsed_ms": 0.09,
+        "chat_calls": 0,
+        "outcome": "ok",
+        "tool": ""
+      }
+    ],
+    "route_source": "rule",
+    "stop": "",
+    "chat_calls": 1,
+    "verified": true,
+    "rag": {
+      "doc_id": "8312f007e5",
+      "task": "fact",
+      "span_chunk_ids": [
+        "8312f007e5#042057-1ae5ed",
+        "8312f007e5#301873-afed87",
+        "8312f007e5#305304-790f44",
+        "8312f007e5#305781-7be910",
+        "8312f007e5#330709-bd1651"
+      ],
+      "candidate_ids": [
+        "8312f007e5#300818-78514d",
+        "8312f007e5#379494-efcfa0",
+        "8312f007e5#305781-7be910",
+        "8312f007e5#301873-afed87",
+        "8312f007e5#199675-41b08a",
+        "8312f007e5#309005-1d590e",
+        "8312f007e5#042057-1ae5ed",
+        "8312f007e5#249038-fe5eea",
+        "8312f007e5#305304-790f44",
+        "8312f007e5#042687-223d9d",
+        "8312f007e5#136702-ad8ce2",
+        "8312f007e5#297008-5f5fa8",
+        "8312f007e5#045021-58bf6e",
+        "8312f007e5#172188-2c1722",
+        "8312f007e5#307951-f72302",
+        "8312f007e5#330709-bd1651",
+        "8312f007e5#091619-df72b7",
+        "8312f007e5#301396-d43dac",
+        "8312f007e5#302279-23b5ad",
+        "8312f007e5#304117-257b9c",
+        "8312f007e5#004022-98af6b",
+        "8312f007e5#312925-bd2113",
+        "8312f007e5#299560-f865c8",
+        "8312f007e5#323753-434928",
+        "8312f007e5#250429-dffc1d",
+        "8312f007e5#326373-e937ed",
+        "8312f007e5#343817-464c6e",
+        "8312f007e5#176499-c7b17d",
+        "8312f007e5#360247-19de4e",
+        "8312f007e5#366853-9472c6"
+      ],
+      "ranked_ids": [
+        "8312f007e5#301873-afed87",
+        "8312f007e5#330709-bd1651",
+        "8312f007e5#042057-1ae5ed",
+        "8312f007e5#305304-790f44",
+        "8312f007e5#305781-7be910"
+      ],
+      "evidence_ids": {
+        "E1": "8312f007e5#301873-afed87",
+        "E2": "8312f007e5#330709-bd1651",
+        "E3": "8312f007e5#042057-1ae5ed",
+        "E4": "8312f007e5#305304-790f44",
+        "E5": "8312f007e5#305781-7be910"
+      },
+      "original_tokens": 2165,
+      "compressed_tokens": 1655,
+      "budget_exhausted": false,
+      "rerank_fallback": false,
+      "chat_calls": 1,
+      "latency_ms": {
+        "retrieve": 5053.53,
+        "rerank": 5208.98,
+        "compress": 9.3,
+        "generate": 7826.69
+      },
+      "generation_attempts": [
+        {
+          "attempt": 1,
+          "max_tokens": 3072,
+          "thinking_disabled": false,
+          "finish_reason": "stop",
+          "prompt_tokens": 2091,
+          "completion_tokens": 589,
+          "reasoning_tokens": 503,
+          "content_chars": 184,
+          "outcome": "text"
+        }
+      ]
+    },
+    "memory": {
+      "original_query": "中芯国际2019年的营业收入是多少万元？",
+      "resolved_query": "中芯国际2019年的营业收入是多少万元？",
+      "turn_id": 1,
+      "used": false,
+      "handled_direct": false,
+      "needs_clarification": false,
+      "inherited_fields": [],
+      "overridden_fields": [],
+      "preferences_applied": [],
+      "resolution": {
+        "original_query": "中芯国际2019年的营业收入是多少万元？",
+        "resolved_query": "中芯国际2019年的营业收入是多少万元？",
+        "is_followup": false,
+        "inherited_fields": [],
+        "overridden_fields": [],
+        "needs_clarification": false,
+        "clarification": "",
+        "memory_context": {
+          "session_context": {
+            "current_companies": [
+              "中芯国际"
+            ],
+            "current_periods": [
+              "2019"
+            ],
+            "current_metrics": [
+              "营业收入"
+            ],
+            "current_dimensions": [],
+            "current_scope": "",
+            "current_document_ids": [],
+            "pending_clarification": "",
+            "recent_messages": [],
+            "company_candidates": []
+          },
+          "preferences": {},
+          "research_context": {
+            "history_used": false,
+            "previous": null,
+            "themes": []
+          },
+          "memory_ids": [],
+          "episodes": [],
+          "messages": []
+        },
+        "memory_trace": {
+          "trace_id": "tr_eac09682506441c9",
+          "used": false,
+          "query": "中芯国际2019年的营业收入是多少万元？",
+          "resolved_query": "中芯国际2019年的营业收入是多少万元？",
+          "is_followup": false,
+          "memory_ids": [],
+          "levels": [],
+          "candidate_counts": {},
+          "expanded": [],
+          "stop_reason": "independent_no_deep_recall",
+          "inherited_fields": [],
+          "overridden_fields": [],
+          "conflicts": [],
+          "needs_clarification": false,
+          "elapsed_ms": 0.42,
+          "extra_llm_calls": 0,
+          "embedding_calls": 0,
+          "context_tokens": 205,
+          "turn_id": 1,
+          "writes": [
+            {
+              "op": "EPISODE_ADD",
+              "episode_id": "ep_0acc528a5978acb6"
+            },
+            {
+              "op": "ADD",
+              "memory_id": "mem_413a1b25a45d4844",
+              "category": "research_history",
+              "key": "history",
+              "value": "中芯国际（2019）盈利能力、成长能力、营业收入；状态：answered"
+            }
+          ],
+          "degraded": false,
+          "degraded_reason": ""
+        },
+        "handled_direct": false,
+        "direct_answer": "",
+        "resolved_session_context": {
+          "current_companies": [
+            "中芯国际"
+          ],
+          "current_periods": [
+            "2019"
+          ],
+          "current_metrics": [
+            "营业收入"
+          ],
+          "current_dimensions": [],
+          "current_scope": "",
+          "current_document_ids": [],
+          "pending_clarification": "",
+          "recent_messages": [],
+          "company_candidates": []
+        },
+        "preferences_applied": [],
+        "turn_id": 1
+      },
+      "trace": {
+        "trace_id": "tr_eac09682506441c9",
+        "used": false,
+        "query": "中芯国际2019年的营业收入是多少万元？",
+        "resolved_query": "中芯国际2019年的营业收入是多少万元？",
+        "is_followup": false,
+        "memory_ids": [],
+        "levels": [],
+        "candidate_counts": {},
+        "expanded": [],
+        "stop_reason": "independent_no_deep_recall",
+        "inherited_fields": [],
+        "overridden_fields": [],
+        "conflicts": [],
+        "needs_clarification": false,
+        "elapsed_ms": 0.42,
+        "extra_llm_calls": 0,
+        "embedding_calls": 0,
+        "context_tokens": 205,
+        "turn_id": 1,
+        "writes": [
+          {
+            "op": "EPISODE_ADD",
+            "episode_id": "ep_0acc528a5978acb6"
+          },
+          {
+            "op": "ADD",
+            "memory_id": "mem_413a1b25a45d4844",
+            "category": "research_history",
+            "key": "history",
+            "value": "中芯国际（2019）盈利能力、成长能力、营业收入；状态：answered"
+          }
+        ],
+        "degraded": false,
+        "degraded_reason": ""
+      }
+    },
+    "memory_extra_llm_calls": 0
+  },
+  "original_query": "中芯国际2019年的营业收入是多少万元？",
+  "resolved_query": "中芯国际2019年的营业收入是多少万元？",
+  "memory": {
+    "original_query": "中芯国际2019年的营业收入是多少万元？",
+    "resolved_query": "中芯国际2019年的营业收入是多少万元？",
+    "turn_id": 1,
+    "used": false,
+    "handled_direct": false,
+    "needs_clarification": false,
+    "inherited_fields": [],
+    "overridden_fields": [],
+    "preferences_applied": [],
+    "resolution": {
+      "original_query": "中芯国际2019年的营业收入是多少万元？",
+      "resolved_query": "中芯国际2019年的营业收入是多少万元？",
+      "is_followup": false,
+      "inherited_fields": [],
+      "overridden_fields": [],
+      "needs_clarification": false,
+      "clarification": "",
+      "memory_context": {
+        "session_context": {
+          "current_companies": [
+            "中芯国际"
+          ],
+          "current_periods": [
+            "2019"
+          ],
+          "current_metrics": [
+            "营业收入"
+          ],
+          "current_dimensions": [],
+          "current_scope": "",
+          "current_document_ids": [],
+          "pending_clarification": "",
+          "recent_messages": [],
+          "company_candidates": []
+        },
+        "preferences": {},
+        "research_context": {
+          "history_used": false,
+          "previous": null,
+          "themes": []
+        },
+        "memory_ids": [],
+        "episodes": [],
+        "messages": []
+      },
+      "memory_trace": {
+        "trace_id": "tr_eac09682506441c9",
+        "used": false,
+        "query": "中芯国际2019年的营业收入是多少万元？",
+        "resolved_query": "中芯国际2019年的营业收入是多少万元？",
+        "is_followup": false,
+        "memory_ids": [],
+        "levels": [],
+        "candidate_counts": {},
+        "expanded": [],
+        "stop_reason": "independent_no_deep_recall",
+        "inherited_fields": [],
+        "overridden_fields": [],
+        "conflicts": [],
+        "needs_clarification": false,
+        "elapsed_ms": 0.42,
+        "extra_llm_calls": 0,
+        "embedding_calls": 0,
+        "context_tokens": 205,
+        "turn_id": 1,
+        "writes": [
+          {
+            "op": "EPISODE_ADD",
+            "episode_id": "ep_0acc528a5978acb6"
+          },
+          {
+            "op": "ADD",
+            "memory_id": "mem_413a1b25a45d4844",
+            "category": "research_history",
+            "key": "history",
+            "value": "中芯国际（2019）盈利能力、成长能力、营业收入；状态：answered"
+          }
+        ],
+        "degraded": false,
+        "degraded_reason": ""
+      },
+      "handled_direct": false,
+      "direct_answer": "",
+      "resolved_session_context": {
+        "current_companies": [
+          "中芯国际"
+        ],
+        "current_periods": [
+          "2019"
+        ],
+        "current_metrics": [
+          "营业收入"
+        ],
+        "current_dimensions": [],
+        "current_scope": "",
+        "current_document_ids": [],
+        "pending_clarification": "",
+        "recent_messages": [],
+        "company_candidates": []
+      },
+      "preferences_applied": [],
+      "turn_id": 1
+    },
+    "trace": {
+      "trace_id": "tr_eac09682506441c9",
+      "used": false,
+      "query": "中芯国际2019年的营业收入是多少万元？",
+      "resolved_query": "中芯国际2019年的营业收入是多少万元？",
+      "is_followup": false,
+      "memory_ids": [],
+      "levels": [],
+      "candidate_counts": {},
+      "expanded": [],
+      "stop_reason": "independent_no_deep_recall",
+      "inherited_fields": [],
+      "overridden_fields": [],
+      "conflicts": [],
+      "needs_clarification": false,
+      "elapsed_ms": 0.42,
+      "extra_llm_calls": 0,
+      "embedding_calls": 0,
+      "context_tokens": 205,
+      "turn_id": 1,
+      "writes": [
+        {
+          "op": "EPISODE_ADD",
+          "episode_id": "ep_0acc528a5978acb6"
+        },
+        {
+          "op": "ADD",
+          "memory_id": "mem_413a1b25a45d4844",
+          "category": "research_history",
+          "key": "history",
+          "value": "中芯国际（2019）盈利能力、成长能力、营业收入；状态：answered"
+        }
+      ],
+      "degraded": false,
+      "degraded_reason": ""
+    }
+  }
+}

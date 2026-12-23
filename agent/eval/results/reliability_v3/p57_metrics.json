@@ -1,0 +1,118 @@
+{
+  "baseline_reliability_v2": {
+    "strict": {
+      "automatic": 21,
+      "total": 24,
+      "rate": 0.875
+    },
+    "task_completion": {
+      "completed": 5,
+      "tasks": 26,
+      "rate": 0.192308
+    },
+    "evidence": {
+      "satisfied": 94,
+      "all": 112,
+      "rate": 0.839286
+    },
+    "covered": 92,
+    "required": 101,
+    "calls": 70,
+    "wall_ms": 685723,
+    "gap_scores": {
+      "passed": 20,
+      "total": 20
+    },
+    "protected_evidence": {
+      "lost": 0,
+      "lost_to_missing": 0
+    }
+  },
+  "attempt1": {
+    "strict": {
+      "automatic": 19,
+      "total": 24,
+      "rate": 0.791667
+    },
+    "task_completion": {
+      "completed": 23,
+      "tasks": 27,
+      "rate": 0.851852
+    },
+    "evidence": {
+      "satisfied": 85,
+      "all": 90,
+      "rate": 0.944444
+    },
+    "covered": 85,
+    "required": 101,
+    "calls": 61,
+    "wall_ms": 178033,
+    "gap_scores": {
+      "passed": 20,
+      "total": 20
+    },
+    "protected_evidence": {
+      "lost": 2,
+      "lost_to_missing": 0
+    }
+  },
+  "attempt2": {
+    "strict": {
+      "automatic": 20,
+      "total": 24,
+      "rate": 0.833333
+    },
+    "task_completion": {
+      "completed": 20,
+      "tasks": 23,
+      "rate": 0.869565
+    },
+    "evidence": {
+      "satisfied": 87,
+      "all": 91,
+      "rate": 0.956044
+    },
+    "covered": 86,
+    "required": 101,
+    "calls": 60,
+    "wall_ms": 209967,
+    "gap_scores": {
+      "passed": 20,
+      "total": 20
+    },
+    "protected_evidence": {
+      "lost": 4,
+      "lost_to_missing": 0
+    }
+  },
+  "final_reliability_v3": {
+    "strict": {
+      "automatic": 21,
+      "total": 24,
+      "rate": 0.875
+    },
+    "task_completion": {
+      "completed": 21,
+      "tasks": 24,
+      "rate": 0.875
+    },
+    "evidence": {
+      "satisfied": 94,
+      "all": 98,
+      "rate": 0.959184
+    },
+    "covered": 94,
+    "required": 101,
+    "calls": 59,
+    "wall_ms": 166349,
+    "gap_scores": {
+      "passed": 20,
+      "total": 20
+    },
+    "protected_evidence": {
+      "lost": 4,
+      "lost_to_missing": 0
+    }
+  }
+}

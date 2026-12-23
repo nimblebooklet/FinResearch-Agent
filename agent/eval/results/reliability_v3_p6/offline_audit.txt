@@ -1,0 +1,11 @@
+Full Counter({'wall_ms': 154036, 'required': 101, 'covered': 93, 'calls': 58, 'route': 24, 'automatic': 21})
+
+Missing 2 partial ['必需要点'] ['总负债', '所有者权益', '风险因素', '应对措施']
+
+Missing 6 partial ['必需要点'] ['毛利率', '净资产收益率']
+
+Missing 9 partial ['必需要点'] ['主营业务', '管理层讨论与分析']
+
+Counter({'ids': 66, 'located': 66, 'completed_pass': 20, 'calculations': 19, 'reports': 15, 'report_pass': 12, 'fast_pass': 8, 'fallback': 0})
+
+Gaps 20 20

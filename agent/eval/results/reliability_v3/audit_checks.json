@@ -1,0 +1,16 @@
+{
+  "full_automatic": 21,
+  "full_total": 24,
+  "covered": 94,
+  "required": 101,
+  "ids": 68,
+  "located": 68,
+  "calculations_recalculated": 18,
+  "reports": 15,
+  "report_pass": 12,
+  "fast_pass": 8,
+  "fallback": 0,
+  "gap_passed": 20,
+  "gap_total": 20,
+  "note": "audit_accuracy after adding independent net-margin recalculation; score_evidence.py untouched"
+}

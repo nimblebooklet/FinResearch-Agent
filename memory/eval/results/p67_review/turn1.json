@@ -1,0 +1,430 @@
+{
+  "query": "贵州茅台2024年合并口径的营业收入是多少元？",
+  "task": "fact",
+  "status": "answered",
+  "answer": "贵州茅台2024年合并口径营业收入为170,899,152,276.34元。 [E1]",
+  "limitations": [],
+  "claims": [
+    {
+      "text": "贵州茅台2024年合并口径营业收入为170,899,152,276.34元。",
+      "evidence_ids": [
+        "E1"
+      ]
+    }
+  ],
+  "operands": [],
+  "citations": [
+    {
+      "evidence_id": "E1",
+      "chunk_id": "b4c065d9fd#078334-8e7dd0",
+      "doc_id": "b4c065d9fd",
+      "doc_title": "贵州茅台酒股份有限公司2024年年度报告",
+      "page": 63,
+      "section": "第十节 财务报告 > 二、财务报表",
+      "kind": "table",
+      "text": "[E1] 合并利润表\n单位：元 币种：人民币\n| 项目 | 附注 | 2024年度 | 2023年度 |\n| 其中：营业收入 | 40 | 170,899,152,276.34 | 147,693,604,994.14 |",
+      "spans": [
+        {
+          "chunk_id": "b4c065d9fd#077991-c029ad",
+          "doc_id": "b4c065d9fd",
+          "page": 63,
+          "start": 78304,
+          "end": 78309,
+          "text": "合并利润表"
+        },
+        {
+          "chunk_id": "b4c065d9fd#077991-c029ad",
+          "doc_id": "b4c065d9fd",
+          "page": 63,
+          "start": 78322,
+          "end": 78333,
+          "text": "单位：元 币种：人民币"
+        },
+        {
+          "chunk_id": "b4c065d9fd#078334-8e7dd0",
+          "doc_id": "b4c065d9fd",
+          "page": 63,
+          "start": 78334,
+          "end": 78363,
+          "text": "| 项目 | 附注 | 2024年度 | 2023年度 |"
+        },
+        {
+          "chunk_id": "b4c065d9fd#078334-8e7dd0",
+          "doc_id": "b4c065d9fd",
+          "page": 63,
+          "start": 78447,
+          "end": 78505,
+          "text": "| 其中：营业收入 | 40 | 170,899,152,276.34 | 147,693,604,994.14 |"
+        }
+      ],
+      "rank": 1,
+      "score": 1.0,
+      "source": "statement",
+      "token_count": 112,
+      "metadata_header": ""
+    }
+  ],
+  "calculation": null,
+  "scoped_calculations": [],
+  "trace": {
+    "report": null,
+    "research": null,
+    "planner": null,
+    "route": "fast",
+    "reason_code": "lookup",
+    "complexity": "low",
+    "output_type": "answer",
+    "execution_backend": "rag",
+    "companies": [
+      "贵州茅台"
+    ],
+    "periods": [
+      "2024年"
+    ],
+    "dimensions": [],
+    "router_llm_calls": 0,
+    "router_tokens": 0,
+    "router_latency_ms": 1.57,
+    "path": [
+      "supervisor",
+      "rag",
+      "verify"
+    ],
+    "steps": [
+      {
+        "node": "supervisor",
+        "elapsed_ms": 1.57,
+        "chat_calls": 0,
+        "outcome": "ok",
+        "tool": ""
+      },
+      {
+        "node": "rag",
+        "elapsed_ms": 619.92,
+        "chat_calls": 0,
+        "outcome": "ok",
+        "tool": ""
+      },
+      {
+        "node": "verify",
+        "elapsed_ms": 0.1,
+        "chat_calls": 0,
+        "outcome": "ok",
+        "tool": ""
+      }
+    ],
+    "route_source": "rule",
+    "stop": "",
+    "chat_calls": 0,
+    "verified": true,
+    "rag": {
+      "doc_id": "b4c065d9fd",
+      "task": "fact",
+      "span_chunk_ids": [
+        "b4c065d9fd#077991-c029ad",
+        "b4c065d9fd#078334-8e7dd0"
+      ],
+      "candidate_ids": [
+        "b4c065d9fd#078334-8e7dd0"
+      ],
+      "ranked_ids": [
+        "b4c065d9fd#078334-8e7dd0"
+      ],
+      "evidence_ids": {
+        "E1": "b4c065d9fd#078334-8e7dd0"
+      },
+      "original_tokens": 111,
+      "compressed_tokens": 111,
+      "budget_exhausted": false,
+      "rerank_fallback": false,
+      "chat_calls": 0,
+      "latency_ms": {},
+      "generation_attempts": []
+    },
+    "memory": {
+      "original_query": "贵州茅台2024年合并口径的营业收入是多少元？",
+      "resolved_query": "贵州茅台2024年合并口径的营业收入是多少元？",
+      "turn_id": 1,
+      "used": false,
+      "handled_direct": false,
+      "needs_clarification": false,
+      "inherited_fields": [],
+      "overridden_fields": [],
+      "preferences_applied": [],
+      "resolution": {
+        "original_query": "贵州茅台2024年合并口径的营业收入是多少元？",
+        "resolved_query": "贵州茅台2024年合并口径的营业收入是多少元？",
+        "is_followup": false,
+        "inherited_fields": [],
+        "overridden_fields": [],
+        "needs_clarification": false,
+        "clarification": "",
+        "memory_context": {
+          "session_context": {
+            "current_companies": [
+              "贵州茅台"
+            ],
+            "current_periods": [
+              "2024"
+            ],
+            "current_metrics": [
+              "营业收入"
+            ],
+            "current_dimensions": [],
+            "current_scope": "",
+            "current_document_ids": [],
+            "pending_clarification": "",
+            "recent_messages": [],
+            "company_candidates": []
+          },
+          "preferences": {},
+          "research_context": {
+            "history_used": false,
+            "previous": null,
+            "themes": []
+          },
+          "memory_ids": [],
+          "episodes": [],
+          "messages": []
+        },
+        "memory_trace": {
+          "trace_id": "tr_e08f7432973b45c1",
+          "used": false,
+          "query": "贵州茅台2024年合并口径的营业收入是多少元？",
+          "resolved_query": "贵州茅台2024年合并口径的营业收入是多少元？",
+          "is_followup": false,
+          "memory_ids": [],
+          "levels": [],
+          "candidate_counts": {},
+          "expanded": [],
+          "stop_reason": "independent_no_deep_recall",
+          "inherited_fields": [],
+          "overridden_fields": [],
+          "conflicts": [],
+          "needs_clarification": false,
+          "elapsed_ms": 5.38,
+          "extra_llm_calls": 0,
+          "embedding_calls": 0,
+          "context_tokens": 205,
+          "turn_id": 1,
+          "writes": [
+            {
+              "op": "EPISODE_ADD",
+              "episode_id": "ep_2935a18d81f622f8"
+            },
+            {
+              "op": "ADD",
+              "memory_id": "mem_c72f718363a843aa",
+              "category": "research_history",
+              "key": "history",
+              "value": "贵州茅台（2024）盈利能力、成长能力、营业收入；状态：answered"
+            }
+          ],
+          "degraded": false,
+          "degraded_reason": ""
+        },
+        "handled_direct": false,
+        "direct_answer": "",
+        "resolved_session_context": {
+          "current_companies": [
+            "贵州茅台"
+          ],
+          "current_periods": [
+            "2024"
+          ],
+          "current_metrics": [
+            "营业收入"
+          ],
+          "current_dimensions": [],
+          "current_scope": "",
+          "current_document_ids": [],
+          "pending_clarification": "",
+          "recent_messages": [],
+          "company_candidates": []
+        },
+        "preferences_applied": [],
+        "turn_id": 1
+      },
+      "trace": {
+        "trace_id": "tr_e08f7432973b45c1",
+        "used": false,
+        "query": "贵州茅台2024年合并口径的营业收入是多少元？",
+        "resolved_query": "贵州茅台2024年合并口径的营业收入是多少元？",
+        "is_followup": false,
+        "memory_ids": [],
+        "levels": [],
+        "candidate_counts": {},
+        "expanded": [],
+        "stop_reason": "independent_no_deep_recall",
+        "inherited_fields": [],
+        "overridden_fields": [],
+        "conflicts": [],
+        "needs_clarification": false,
+        "elapsed_ms": 5.38,
+        "extra_llm_calls": 0,
+        "embedding_calls": 0,
+        "context_tokens": 205,
+        "turn_id": 1,
+        "writes": [
+          {
+            "op": "EPISODE_ADD",
+            "episode_id": "ep_2935a18d81f622f8"
+          },
+          {
+            "op": "ADD",
+            "memory_id": "mem_c72f718363a843aa",
+            "category": "research_history",
+            "key": "history",
+            "value": "贵州茅台（2024）盈利能力、成长能力、营业收入；状态：answered"
+          }
+        ],
+        "degraded": false,
+        "degraded_reason": ""
+      }
+    },
+    "memory_extra_llm_calls": 0
+  },
+  "original_query": "贵州茅台2024年合并口径的营业收入是多少元？",
+  "resolved_query": "贵州茅台2024年合并口径的营业收入是多少元？",
+  "memory": {
+    "original_query": "贵州茅台2024年合并口径的营业收入是多少元？",
+    "resolved_query": "贵州茅台2024年合并口径的营业收入是多少元？",
+    "turn_id": 1,
+    "used": false,
+    "handled_direct": false,
+    "needs_clarification": false,
+    "inherited_fields": [],
+    "overridden_fields": [],
+    "preferences_applied": [],
+    "resolution": {
+      "original_query": "贵州茅台2024年合并口径的营业收入是多少元？",
+      "resolved_query": "贵州茅台2024年合并口径的营业收入是多少元？",
+      "is_followup": false,
+      "inherited_fields": [],
+      "overridden_fields": [],
+      "needs_clarification": false,
+      "clarification": "",
+      "memory_context": {
+        "session_context": {
+          "current_companies": [
+            "贵州茅台"
+          ],
+          "current_periods": [
+            "2024"
+          ],
+          "current_metrics": [
+            "营业收入"
+          ],
+          "current_dimensions": [],
+          "current_scope": "",
+          "current_document_ids": [],
+          "pending_clarification": "",
+          "recent_messages": [],
+          "company_candidates": []
+        },
+        "preferences": {},
+        "research_context": {
+          "history_used": false,
+          "previous": null,
+          "themes": []
+        },
+        "memory_ids": [],
+        "episodes": [],
+        "messages": []
+      },
+      "memory_trace": {
+        "trace_id": "tr_e08f7432973b45c1",
+        "used": false,
+        "query": "贵州茅台2024年合并口径的营业收入是多少元？",
+        "resolved_query": "贵州茅台2024年合并口径的营业收入是多少元？",
+        "is_followup": false,
+        "memory_ids": [],
+        "levels": [],
+        "candidate_counts": {},
+        "expanded": [],
+        "stop_reason": "independent_no_deep_recall",
+        "inherited_fields": [],
+        "overridden_fields": [],
+        "conflicts": [],
+        "needs_clarification": false,
+        "elapsed_ms": 5.38,
+        "extra_llm_calls": 0,
+        "embedding_calls": 0,
+        "context_tokens": 205,
+        "turn_id": 1,
+        "writes": [
+          {
+            "op": "EPISODE_ADD",
+            "episode_id": "ep_2935a18d81f622f8"
+          },
+          {
+            "op": "ADD",
+            "memory_id": "mem_c72f718363a843aa",
+            "category": "research_history",
+            "key": "history",
+            "value": "贵州茅台（2024）盈利能力、成长能力、营业收入；状态：answered"
+          }
+        ],
+        "degraded": false,
+        "degraded_reason": ""
+      },
+      "handled_direct": false,
+      "direct_answer": "",
+      "resolved_session_context": {
+        "current_companies": [
+          "贵州茅台"
+        ],
+        "current_periods": [
+          "2024"
+        ],
+        "current_metrics": [
+          "营业收入"
+        ],
+        "current_dimensions": [],
+        "current_scope": "",
+        "current_document_ids": [],
+        "pending_clarification": "",
+        "recent_messages": [],
+        "company_candidates": []
+      },
+      "preferences_applied": [],
+      "turn_id": 1
+    },
+    "trace": {
+      "trace_id": "tr_e08f7432973b45c1",
+      "used": false,
+      "query": "贵州茅台2024年合并口径的营业收入是多少元？",
+      "resolved_query": "贵州茅台2024年合并口径的营业收入是多少元？",
+      "is_followup": false,
+      "memory_ids": [],
+      "levels": [],
+      "candidate_counts": {},
+      "expanded": [],
+      "stop_reason": "independent_no_deep_recall",
+      "inherited_fields": [],
+      "overridden_fields": [],
+      "conflicts": [],
+      "needs_clarification": false,
+      "elapsed_ms": 5.38,
+      "extra_llm_calls": 0,
+      "embedding_calls": 0,
+      "context_tokens": 205,
+      "turn_id": 1,
+      "writes": [
+        {
+          "op": "EPISODE_ADD",
+          "episode_id": "ep_2935a18d81f622f8"
+        },
+        {
+          "op": "ADD",
+          "memory_id": "mem_c72f718363a843aa",
+          "category": "research_history",
+          "key": "history",
+          "value": "贵州茅台（2024）盈利能力、成长能力、营业收入；状态：answered"
+        }
+      ],
+      "degraded": false,
+      "degraded_reason": ""
+    }
+  }
+}

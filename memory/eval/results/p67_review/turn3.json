@@ -1,0 +1,2716 @@
+{
+  "citations": [
+    {
+      "evidence_id": "G1",
+      "chunk_id": "b4c065d9fd#078334-8e7dd0",
+      "doc_id": "b4c065d9fd",
+      "doc_title": "贵州茅台酒股份有限公司2024年年度报告",
+      "page": 63,
+      "section": "第十节 财务报告 > 二、财务报表",
+      "kind": "table",
+      "text": "[G1] 合并利润表\n单位：元 币种：人民币\n| 项目 | 附注 | 2024年度 | 2023年度 |\n| 其中：营业收入 | 40 | 170,899,152,276.34 | 147,693,604,994.14 |",
+      "spans": [
+        {
+          "chunk_id": "b4c065d9fd#077991-c029ad",
+          "doc_id": "b4c065d9fd",
+          "page": 63,
+          "start": 78304,
+          "end": 78309,
+          "text": "合并利润表"
+        },
+        {
+          "chunk_id": "b4c065d9fd#077991-c029ad",
+          "doc_id": "b4c065d9fd",
+          "page": 63,
+          "start": 78322,
+          "end": 78333,
+          "text": "单位：元 币种：人民币"
+        },
+        {
+          "chunk_id": "b4c065d9fd#078334-8e7dd0",
+          "doc_id": "b4c065d9fd",
+          "page": 63,
+          "start": 78334,
+          "end": 78363,
+          "text": "| 项目 | 附注 | 2024年度 | 2023年度 |"
+        },
+        {
+          "chunk_id": "b4c065d9fd#078334-8e7dd0",
+          "doc_id": "b4c065d9fd",
+          "page": 63,
+          "start": 78447,
+          "end": 78505,
+          "text": "| 其中：营业收入 | 40 | 170,899,152,276.34 | 147,693,604,994.14 |"
+        }
+      ],
+      "rank": 1,
+      "score": 1.0,
+      "source": "statement",
+      "token_count": 112,
+      "metadata_header": ""
+    },
+    {
+      "evidence_id": "G2",
+      "chunk_id": "b4c065d9fd#078334-8e7dd0",
+      "doc_id": "b4c065d9fd",
+      "doc_title": "贵州茅台酒股份有限公司2024年年度报告",
+      "page": 63,
+      "section": "第十节 财务报告 > 二、财务报表",
+      "kind": "table",
+      "text": "[G2] 合并利润表\n单位：元 币种：人民币\n| 项目 | 附注 | 2024年度 | 2023年度 |\n| 其中：营业成本 | 40 | 13,789,482,367.98 | 11,867,273,851.78 |",
+      "spans": [
+        {
+          "chunk_id": "b4c065d9fd#077991-c029ad",
+          "doc_id": "b4c065d9fd",
+          "page": 63,
+          "start": 78304,
+          "end": 78309,
+          "text": "合并利润表"
+        },
+        {
+          "chunk_id": "b4c065d9fd#077991-c029ad",
+          "doc_id": "b4c065d9fd",
+          "page": 63,
+          "start": 78322,
+          "end": 78333,
+          "text": "单位：元 币种：人民币"
+        },
+        {
+          "chunk_id": "b4c065d9fd#078334-8e7dd0",
+          "doc_id": "b4c065d9fd",
+          "page": 63,
+          "start": 78334,
+          "end": 78363,
+          "text": "| 项目 | 附注 | 2024年度 | 2023年度 |"
+        },
+        {
+          "chunk_id": "b4c065d9fd#078334-8e7dd0",
+          "doc_id": "b4c065d9fd",
+          "page": 63,
+          "start": 78653,
+          "end": 78709,
+          "text": "| 其中：营业成本 | 40 | 13,789,482,367.98 | 11,867,273,851.78 |"
+        }
+      ],
+      "rank": 1,
+      "score": 1.0,
+      "source": "statement",
+      "token_count": 110,
+      "metadata_header": ""
+    },
+    {
+      "evidence_id": "G3",
+      "chunk_id": "b4c065d9fd#080013-d7e920",
+      "doc_id": "b4c065d9fd",
+      "doc_title": "贵州茅台酒股份有限公司2024年年度报告",
+      "page": 64,
+      "section": "第十节 财务报告 > 二、财务报表",
+      "kind": "table",
+      "text": "[G3] 合并利润表\n单位：元 币种：人民币\n| 项目 | 附注 | 2024年度 | 2023年度 |\n| 五、净利润（净亏损以“－”号填列） |  | 89,334,728,025.90 | 77,521,476,277.80 |",
+      "spans": [
+        {
+          "chunk_id": "b4c065d9fd#077991-c029ad",
+          "doc_id": "b4c065d9fd",
+          "page": 63,
+          "start": 78304,
+          "end": 78309,
+          "text": "合并利润表"
+        },
+        {
+          "chunk_id": "b4c065d9fd#077991-c029ad",
+          "doc_id": "b4c065d9fd",
+          "page": 63,
+          "start": 78322,
+          "end": 78333,
+          "text": "单位：元 币种：人民币"
+        },
+        {
+          "chunk_id": "b4c065d9fd#078334-8e7dd0",
+          "doc_id": "b4c065d9fd",
+          "page": 63,
+          "start": 78334,
+          "end": 78363,
+          "text": "| 项目 | 附注 | 2024年度 | 2023年度 |"
+        },
+        {
+          "chunk_id": "b4c065d9fd#080013-d7e920",
+          "doc_id": "b4c065d9fd",
+          "page": 64,
+          "start": 80013,
+          "end": 80077,
+          "text": "| 五、净利润（净亏损以“－”号填列） |  | 89,334,728,025.90 | 77,521,476,277.80 |"
+        }
+      ],
+      "rank": 1,
+      "score": 1.0,
+      "source": "statement",
+      "token_count": 118,
+      "metadata_header": ""
+    },
+    {
+      "evidence_id": "G4",
+      "chunk_id": "b4c065d9fd#084248-8812c4",
+      "doc_id": "b4c065d9fd",
+      "doc_title": "贵州茅台酒股份有限公司2024年年度报告",
+      "page": 67,
+      "section": "第十节 财务报告 > 二、财务报表",
+      "kind": "table",
+      "text": "[G4] 合并现金流量表\n单位：元 币种：人民币\n| 项目 | 附注 | 2024年度 | 2023年度 |\n| 经营活动产生的现金流量净额 |  | 92,463,692,168.43 | 66,593,247,721.09 |",
+      "spans": [
+        {
+          "chunk_id": "b4c065d9fd#082449-b60eef",
+          "doc_id": "b4c065d9fd",
+          "page": 66,
+          "start": 83219,
+          "end": 83226,
+          "text": "合并现金流量表"
+        },
+        {
+          "chunk_id": "b4c065d9fd#082449-b60eef",
+          "doc_id": "b4c065d9fd",
+          "page": 66,
+          "start": 83239,
+          "end": 83250,
+          "text": "单位：元 币种：人民币"
+        },
+        {
+          "chunk_id": "b4c065d9fd#083251-96d679",
+          "doc_id": "b4c065d9fd",
+          "page": 66,
+          "start": 83251,
+          "end": 83280,
+          "text": "| 项目 | 附注 | 2024年度 | 2023年度 |"
+        },
+        {
+          "chunk_id": "b4c065d9fd#084248-8812c4",
+          "doc_id": "b4c065d9fd",
+          "page": 67,
+          "start": 84490,
+          "end": 84550,
+          "text": "| 经营活动产生的现金流量净额 |  | 92,463,692,168.43 | 66,593,247,721.09 |"
+        }
+      ],
+      "rank": 1,
+      "score": 1.0,
+      "source": "statement",
+      "token_count": 116,
+      "metadata_header": ""
+    },
+    {
+      "evidence_id": "G5",
+      "chunk_id": "b4c065d9fd#085139-5ac9a5",
+      "doc_id": "b4c065d9fd",
+      "doc_title": "贵州茅台酒股份有限公司2024年年度报告",
+      "page": 67,
+      "section": "第十节 财务报告 > 二、财务报表",
+      "kind": "table",
+      "text": "[G5] 合并现金流量表\n单位：元 币种：人民币\n| 项目 | 附注 | 2024年度 | 2023年度 |\n| 投资活动产生的现金流量净额 |  | -1,785,202,630.71 | -9,724,414,015.16 |",
+      "spans": [
+        {
+          "chunk_id": "b4c065d9fd#082449-b60eef",
+          "doc_id": "b4c065d9fd",
+          "page": 66,
+          "start": 83219,
+          "end": 83226,
+          "text": "合并现金流量表"
+        },
+        {
+          "chunk_id": "b4c065d9fd#082449-b60eef",
+          "doc_id": "b4c065d9fd",
+          "page": 66,
+          "start": 83239,
+          "end": 83250,
+          "text": "单位：元 币种：人民币"
+        },
+        {
+          "chunk_id": "b4c065d9fd#083251-96d679",
+          "doc_id": "b4c065d9fd",
+          "page": 66,
+          "start": 83251,
+          "end": 83280,
+          "text": "| 项目 | 附注 | 2024年度 | 2023年度 |"
+        },
+        {
+          "chunk_id": "b4c065d9fd#085139-5ac9a5",
+          "doc_id": "b4c065d9fd",
+          "page": 67,
+          "start": 85197,
+          "end": 85257,
+          "text": "| 投资活动产生的现金流量净额 |  | -1,785,202,630.71 | -9,724,414,015.16 |"
+        }
+      ],
+      "rank": 1,
+      "score": 1.0,
+      "source": "statement",
+      "token_count": 116,
+      "metadata_header": ""
+    },
+    {
+      "evidence_id": "G6",
+      "chunk_id": "b4c065d9fd#085631-14579e",
+      "doc_id": "b4c065d9fd",
+      "doc_title": "贵州茅台酒股份有限公司2024年年度报告",
+      "page": 67,
+      "section": "第十节 财务报告 > 二、财务报表",
+      "kind": "table",
+      "text": "[G6] 合并现金流量表\n单位：元 币种：人民币\n| 项目 | 附注 | 2024年度 | 2023年度 |\n| 筹资活动产生的现金流量净额 |  | -71,067,506,484.81 | -58,889,101,991.94 |",
+      "spans": [
+        {
+          "chunk_id": "b4c065d9fd#082449-b60eef",
+          "doc_id": "b4c065d9fd",
+          "page": 66,
+          "start": 83219,
+          "end": 83226,
+          "text": "合并现金流量表"
+        },
+        {
+          "chunk_id": "b4c065d9fd#082449-b60eef",
+          "doc_id": "b4c065d9fd",
+          "page": 66,
+          "start": 83239,
+          "end": 83250,
+          "text": "单位：元 币种：人民币"
+        },
+        {
+          "chunk_id": "b4c065d9fd#083251-96d679",
+          "doc_id": "b4c065d9fd",
+          "page": 66,
+          "start": 83251,
+          "end": 83280,
+          "text": "| 项目 | 附注 | 2024年度 | 2023年度 |"
+        },
+        {
+          "chunk_id": "b4c065d9fd#085631-14579e",
+          "doc_id": "b4c065d9fd",
+          "page": 67,
+          "start": 85689,
+          "end": 85751,
+          "text": "| 筹资活动产生的现金流量净额 |  | -71,067,506,484.81 | -58,889,101,991.94 |"
+        }
+      ],
+      "rank": 1,
+      "score": 1.0,
+      "source": "statement",
+      "token_count": 118,
+      "metadata_header": ""
+    }
+  ],
+  "query": "继续上次贵州茅台的研究，综合分析盈利能力和现金流，生成研究报告",
+  "task": "analysis",
+  "status": "partial",
+  "answer": "# 贵州茅台财务研究报告\n\n研究问题　分析贵州茅台2024年合并口径的盈利能力、现金流，生成研究报告\n\n## 摘要\n\n- 计算 · 贵州茅台 2024年 合并口径毛利率为91.93%。 [G1] [G2]\n- 计算 · 贵州茅台 2024年 合并口径净利率为52.27%。 [G3] [G1]\n- 计算 · 贵州茅台 2024年 合并口径净现比为1.04倍。经营活动现金流量净额高于净利润。 [G4] [G3]\n\n## 核心财务指标\n\n| 公司、期间与口径 | 指标 | 数值 | 依据 |\n|---|---|---:|---|\n| 贵州茅台 2024年 合并口径 | 营业收入 | 170,899,152,276.34元 | 披露 [G1] |\n| 贵州茅台 2024年 合并口径 | 营业成本 | 13,789,482,367.98元 | 披露 [G2] |\n| 贵州茅台 2024年 合并口径 | 净利润 | 89,334,728,025.90元 | 披露 [G3] |\n| 贵州茅台 2024年 合并口径 | 毛利率 | 91.93% | 计算 [G1] [G2] |\n| 贵州茅台 2024年 合并口径 | 净利率 | 52.27% | 计算 [G3] [G1] |\n| 贵州茅台 2024年 合并口径 | 经营活动现金流量净额 | 92,463,692,168.43元 | 披露 [G4] |\n| 贵州茅台 2024年 合并口径 | 投资活动现金流量净额 | -1,785,202,630.71元 | 披露 [G5] |\n| 贵州茅台 2024年 合并口径 | 筹资活动现金流量净额 | -71,067,506,484.81元 | 披露 [G6] |\n| 贵州茅台 2024年 合并口径 | 净现比 | 1.04倍 | 计算 [G4] [G3] |\n\n## 分析\n\n### 盈利能力\n\n- 计算 · 贵州茅台 2024年 合并口径毛利率为91.93%。 [G1] [G2]\n- 计算 · 贵州茅台 2024年 合并口径净利率为52.27%。 [G3] [G1]\n\n### 现金流\n\n- 披露 · 贵州茅台 2024年 合并口径经营活动现金流量净额为92,463,692,168.43元。现金净流入。 [G4]\n- 计算 · 贵州茅台 2024年 合并口径净现比为1.04倍。经营活动现金流量净额高于净利润。 [G4] [G3]\n\n## 计算明细\n\n- 贵州茅台 2024年 合并口径毛利率（2024年营业收入170,899,152,276.34元、2024年营业成本13,789,482,367.98元） (170899152276.34 − 13789482367.98) ÷ 170899152276.34 × 100% = 91.93% [G1] [G2]\n- 贵州茅台 2024年 合并口径净利率（2024年净利润89,334,728,025.90元、2024年营业收入170,899,152,276.34元） 89334728025.90 ÷ 170899152276.34 × 100% = 52.27% [G3] [G1]\n- 贵州茅台 2024年 合并口径净现比（2024年经营活动现金流量净额92,463,692,168.43元、2024年净利润89,334,728,025.90元） 92463692168.43 ÷ 89334728025.90 = 1.04倍 [G4] [G3]\n\n## 研究局限\n\n- 贵州茅台 2024 合并净资产收益率未核实\n- 请补充贵州茅台 2024 合并净资产收益率的原文，包含期间、口径及相关单位。\n- 部分子任务未完成或仍有口径限制，仅列出已核实的结果。\n\n## 来源\n\n- [G1] 《贵州茅台酒股份有限公司2024年年度报告》第63页 · 第十节 财务报告 &gt; 二、财务报表\n- [G2] 《贵州茅台酒股份有限公司2024年年度报告》第63页 · 第十节 财务报告 &gt; 二、财务报表\n- [G3] 《贵州茅台酒股份有限公司2024年年度报告》第63、64页 · 第十节 财务报告 &gt; 二、财务报表\n- [G4] 《贵州茅台酒股份有限公司2024年年度报告》第66、67页 · 第十节 财务报告 &gt; 二、财务报表\n- [G5] 《贵州茅台酒股份有限公司2024年年度报告》第66、67页 · 第十节 财务报告 &gt; 二、财务报表\n- [G6] 《贵州茅台酒股份有限公司2024年年度报告》第66、67页 · 第十节 财务报告 &gt; 二、财务报表",
+  "trace": {
+    "report": {
+      "calls": 1,
+      "tokens": 600,
+      "unknown_usage": 0,
+      "reason": ""
+    },
+    "research": {
+      "workers": 3,
+      "limits": {
+        "workers": 3,
+        "calls": 22,
+        "tools": 18,
+        "searches": 12,
+        "tokens": 63904,
+        "task_timeout": 90.0,
+        "timeout": 240.0
+      },
+      "usage": {
+        "calls": 3,
+        "tokens": 5245,
+        "tools": 7,
+        "searches": 4,
+        "reused": 0,
+        "unknown_usage": 0
+      },
+      "prior_calls": 1,
+      "elapsed_ms": 15984,
+      "tasks": [
+        {
+          "task_id": "T1",
+          "status": "partial",
+          "mode": "direct",
+          "start_ms": 0,
+          "end_ms": 15906,
+          "latency_ms": 15906,
+          "events": [
+            "search_documents",
+            "retrieve",
+            "search_documents",
+            "retrieve",
+            "calculate_financial",
+            "calculate_financial",
+            "chat",
+            "finish:stop"
+          ],
+          "usage": {
+            "calls": 1,
+            "tokens": 1349,
+            "tools": 4,
+            "searches": 2,
+            "reused": 0,
+            "unknown_usage": 0
+          },
+          "limitations": [
+            "未核实的必需证据 净资产收益率"
+          ]
+        },
+        {
+          "task_id": "T2",
+          "status": "completed",
+          "mode": "direct",
+          "start_ms": 15,
+          "end_ms": 15921,
+          "latency_ms": 15906,
+          "events": [
+            "search_documents",
+            "retrieve",
+            "search_documents",
+            "retrieve",
+            "calculate_financial",
+            "chat",
+            "finish:stop"
+          ],
+          "usage": {
+            "calls": 1,
+            "tokens": 1696,
+            "tools": 3,
+            "searches": 2,
+            "reused": 0,
+            "unknown_usage": 0
+          },
+          "limitations": []
+        }
+      ],
+      "citations": 6,
+      "useful": 2
+    },
+    "planner": {
+      "status": "planned",
+      "message": "",
+      "calls": 1,
+      "tokens": 2200,
+      "errors": [],
+      "elapsed_ms": 8882.77
+    },
+    "route": "deep_research",
+    "reason_code": "report_request",
+    "complexity": "high",
+    "output_type": "report",
+    "execution_backend": "executor",
+    "companies": [
+      "贵州茅台"
+    ],
+    "periods": [
+      "2024年"
+    ],
+    "dimensions": [
+      "盈利能力",
+      "现金流"
+    ],
+    "router_llm_calls": 0,
+    "router_tokens": 0,
+    "router_latency_ms": 0.15,
+    "path": [
+      "supervisor",
+      "research_plan",
+      "executor",
+      "verify",
+      "write_report",
+      "verify_report"
+    ],
+    "steps": [
+      {
+        "node": "supervisor",
+        "elapsed_ms": 0.15,
+        "chat_calls": 0,
+        "outcome": "ok",
+        "tool": ""
+      },
+      {
+        "node": "research_plan",
+        "elapsed_ms": 8883.16,
+        "chat_calls": 1,
+        "outcome": "ok",
+        "tool": ""
+      },
+      {
+        "node": "executor",
+        "elapsed_ms": 15988.47,
+        "chat_calls": 2,
+        "outcome": "partial",
+        "tool": ""
+      },
+      {
+        "node": "verify",
+        "elapsed_ms": 0.05,
+        "chat_calls": 0,
+        "outcome": "ok",
+        "tool": ""
+      },
+      {
+        "node": "write_report",
+        "elapsed_ms": 5174.2,
+        "chat_calls": 1,
+        "outcome": "ok",
+        "tool": ""
+      },
+      {
+        "node": "verify_report",
+        "elapsed_ms": 1.12,
+        "chat_calls": 0,
+        "outcome": "llm",
+        "tool": ""
+      }
+    ],
+    "route_source": "rule",
+    "stop": "",
+    "chat_calls": 4,
+    "verified": true,
+    "rag": null,
+    "memory": {
+      "original_query": "继续上次贵州茅台的研究，综合分析盈利能力和现金流，生成研究报告",
+      "resolved_query": "分析贵州茅台2024年合并口径的盈利能力、现金流，生成研究报告",
+      "turn_id": 2,
+      "used": true,
+      "handled_direct": false,
+      "needs_clarification": false,
+      "inherited_fields": [
+        "period",
+        "scope"
+      ],
+      "overridden_fields": [
+        "company",
+        "metrics"
+      ],
+      "preferences_applied": [],
+      "resolution": {
+        "original_query": "继续上次贵州茅台的研究，综合分析盈利能力和现金流，生成研究报告",
+        "resolved_query": "分析贵州茅台2024年合并口径的盈利能力、现金流，生成研究报告",
+        "is_followup": true,
+        "inherited_fields": [
+          "period",
+          "scope"
+        ],
+        "overridden_fields": [
+          "company",
+          "metrics"
+        ],
+        "needs_clarification": false,
+        "clarification": "",
+        "memory_context": {
+          "session_context": {
+            "current_companies": [
+              "贵州茅台"
+            ],
+            "current_periods": [
+              "2024"
+            ],
+            "current_metrics": [
+              "营业收入"
+            ],
+            "current_dimensions": [
+              "盈利能力",
+              "现金流"
+            ],
+            "current_scope": "合并",
+            "current_document_ids": [
+              "b4c065d9fd"
+            ],
+            "pending_clarification": "",
+            "recent_messages": [
+              {
+                "role": "user",
+                "content": "贵州茅台2024年合并口径的营业收入是多少元？"
+              },
+              {
+                "role": "assistant",
+                "content": "贵州茅台2024年合并口径营业收入为170,899,152,276.34元。 [E1]"
+              }
+            ],
+            "company_candidates": [
+              "贵州茅台"
+            ]
+          },
+          "preferences": {},
+          "research_context": {
+            "history_used": true,
+            "previous": {
+              "companies": [
+                "贵州茅台"
+              ],
+              "periods": [
+                "2024"
+              ],
+              "dimensions": [
+                "盈利能力",
+                "成长能力"
+              ],
+              "metrics": [
+                "营业收入"
+              ],
+              "summary": "贵州茅台（2024）盈利能力、成长能力、营业收入；状态：answered"
+            },
+            "themes": [
+              {
+                "theme_id": "th_f027dd9b595643c2",
+                "name": "贵州茅台",
+                "kind": "company",
+                "score": 0.352
+              },
+              {
+                "theme_id": "th_3ce83db035364a84",
+                "name": "盈利能力",
+                "kind": "topic",
+                "score": 0.352
+              },
+              {
+                "theme_id": "th_ad1f1b82efe44255",
+                "name": "成长能力",
+                "kind": "topic",
+                "score": 0.057
+              }
+            ]
+          },
+          "memory_ids": [
+            "mem_c72f718363a843aa",
+            "mem_413a1b25a45d4844"
+          ],
+          "episodes": [
+            {
+              "episode_id": "ep_2935a18d81f622f8",
+              "user_id": "review",
+              "session_id": "a",
+              "companies": [
+                "贵州茅台"
+              ],
+              "periods": [
+                "2024"
+              ],
+              "metrics": [
+                "营业收入"
+              ],
+              "dimensions": [
+                "盈利能力",
+                "成长能力"
+              ],
+              "scope": [
+                "合并"
+              ],
+              "document_ids": [
+                "b4c065d9fd"
+              ],
+              "intent": "fact",
+              "research_status": "answered",
+              "summary": "贵州茅台（2024）盈利能力、成长能力、营业收入；状态：answered",
+              "source_message_ids": [
+                "msg_213de0d51b6ac18d",
+                "msg_345a61669b2f1404"
+              ],
+              "created_at": "2026-12-23T02:04:06+00:00",
+              "updated_at": "2026-12-23T02:04:06+00:00",
+              "dedupe_key": "a|1|2935a18d81f622f8"
+            }
+          ],
+          "messages": []
+        },
+        "memory_trace": {
+          "trace_id": "tr_a7b12ccac3644dbe",
+          "used": true,
+          "query": "继续上次贵州茅台的研究，综合分析盈利能力和现金流，生成研究报告",
+          "resolved_query": "分析贵州茅台2024年合并口径的盈利能力、现金流，生成研究报告",
+          "is_followup": true,
+          "memory_ids": [
+            "mem_c72f718363a843aa",
+            "mem_413a1b25a45d4844"
+          ],
+          "levels": [
+            "theme",
+            "semantic",
+            "episode"
+          ],
+          "candidate_counts": {
+            "themes": 4,
+            "semantics": 2,
+            "episodes": 1
+          },
+          "expanded": [
+            {
+              "level": "theme",
+              "reason": "top 3 个主题候选"
+            },
+            {
+              "level": "semantic",
+              "reason": "召回 2 条原子记忆"
+            },
+            {
+              "level": "episode",
+              "reason": "历史引用或当前字段不足，展开研究事件"
+            }
+          ],
+          "stop_reason": "history_episode_selected",
+          "inherited_fields": [
+            "period",
+            "scope"
+          ],
+          "overridden_fields": [
+            "company",
+            "metrics"
+          ],
+          "conflicts": [],
+          "needs_clarification": false,
+          "elapsed_ms": 4899.15,
+          "extra_llm_calls": 0,
+          "embedding_calls": 1,
+          "context_tokens": 772,
+          "turn_id": 2,
+          "writes": [
+            {
+              "op": "EPISODE_ADD",
+              "episode_id": "ep_db2edaed0c43eef7"
+            },
+            {
+              "op": "ADD",
+              "memory_id": "mem_4d88a205221641a3",
+              "category": "research_history",
+              "key": "history",
+              "value": "贵州茅台（2024）盈利能力、现金流、营业收入、营业成本、净利润、毛利率、净利率、净资产收益率、经营活动现金流量净额、投资活动现金流量净额、筹资活动现金流量净额、净现比；状态：partial"
+            },
+            {
+              "op": "ADD",
+              "memory_id": "mem_962c9654f1c44ddf",
+              "category": "pending_context",
+              "key": "pending",
+              "value": "贵州茅台（2024）盈利能力、现金流、营业收入、营业成本、净利润、毛利率、净利率、净资产收益率、经营活动现金流量净额、投资活动现金流量净额、筹资活动现金流量净额、净现比；状态：partial（待补充）"
+            }
+          ],
+          "degraded": false,
+          "degraded_reason": ""
+        },
+        "handled_direct": false,
+        "direct_answer": "",
+        "resolved_session_context": {
+          "current_companies": [
+            "贵州茅台"
+          ],
+          "current_periods": [
+            "2024"
+          ],
+          "current_metrics": [
+            "营业收入"
+          ],
+          "current_dimensions": [
+            "盈利能力",
+            "现金流"
+          ],
+          "current_scope": "合并",
+          "current_document_ids": [
+            "b4c065d9fd"
+          ],
+          "pending_clarification": "",
+          "recent_messages": [
+            {
+              "role": "user",
+              "content": "贵州茅台2024年合并口径的营业收入是多少元？"
+            },
+            {
+              "role": "assistant",
+              "content": "贵州茅台2024年合并口径营业收入为170,899,152,276.34元。 [E1]"
+            }
+          ],
+          "company_candidates": [
+            "贵州茅台"
+          ]
+        },
+        "preferences_applied": [],
+        "turn_id": 2
+      },
+      "trace": {
+        "trace_id": "tr_a7b12ccac3644dbe",
+        "used": true,
+        "query": "继续上次贵州茅台的研究，综合分析盈利能力和现金流，生成研究报告",
+        "resolved_query": "分析贵州茅台2024年合并口径的盈利能力、现金流，生成研究报告",
+        "is_followup": true,
+        "memory_ids": [
+          "mem_c72f718363a843aa",
+          "mem_413a1b25a45d4844"
+        ],
+        "levels": [
+          "theme",
+          "semantic",
+          "episode"
+        ],
+        "candidate_counts": {
+          "themes": 4,
+          "semantics": 2,
+          "episodes": 1
+        },
+        "expanded": [
+          {
+            "level": "theme",
+            "reason": "top 3 个主题候选"
+          },
+          {
+            "level": "semantic",
+            "reason": "召回 2 条原子记忆"
+          },
+          {
+            "level": "episode",
+            "reason": "历史引用或当前字段不足，展开研究事件"
+          }
+        ],
+        "stop_reason": "history_episode_selected",
+        "inherited_fields": [
+          "period",
+          "scope"
+        ],
+        "overridden_fields": [
+          "company",
+          "metrics"
+        ],
+        "conflicts": [],
+        "needs_clarification": false,
+        "elapsed_ms": 4899.15,
+        "extra_llm_calls": 0,
+        "embedding_calls": 1,
+        "context_tokens": 772,
+        "turn_id": 2,
+        "writes": [
+          {
+            "op": "EPISODE_ADD",
+            "episode_id": "ep_db2edaed0c43eef7"
+          },
+          {
+            "op": "ADD",
+            "memory_id": "mem_4d88a205221641a3",
+            "category": "research_history",
+            "key": "history",
+            "value": "贵州茅台（2024）盈利能力、现金流、营业收入、营业成本、净利润、毛利率、净利率、净资产收益率、经营活动现金流量净额、投资活动现金流量净额、筹资活动现金流量净额、净现比；状态：partial"
+          },
+          {
+            "op": "ADD",
+            "memory_id": "mem_962c9654f1c44ddf",
+            "category": "pending_context",
+            "key": "pending",
+            "value": "贵州茅台（2024）盈利能力、现金流、营业收入、营业成本、净利润、毛利率、净利率、净资产收益率、经营活动现金流量净额、投资活动现金流量净额、筹资活动现金流量净额、净现比；状态：partial（待补充）"
+          }
+        ],
+        "degraded": false,
+        "degraded_reason": ""
+      }
+    },
+    "memory_extra_llm_calls": 0
+  },
+  "research_plan": {
+    "plan_id": "10e6174930e241ea82c3eca9146a7d2b",
+    "original_query": "分析贵州茅台2024年合并口径的盈利能力、现金流，生成研究报告",
+    "research_goal": "评估贵州茅台2024年合并口径盈利能力与现金流质量",
+    "companies": [
+      "贵州茅台"
+    ],
+    "periods": [
+      "2024"
+    ],
+    "document_ids": {
+      "贵州茅台": [
+        "b4c065d9fd"
+      ]
+    },
+    "tasks": [
+      {
+        "task_id": "T1",
+        "title": "盈利能力",
+        "objective": "按指定期间和合并口径核对营业收入、营业成本与净利润，并评估毛利率、净利率及净资产收益率水平",
+        "dimension": "盈利能力",
+        "metrics": [
+          "营业收入",
+          "营业成本",
+          "净利润",
+          "毛利率",
+          "净利率",
+          "净资产收益率"
+        ],
+        "depends_on": [],
+        "task_type": "research",
+        "queries": [
+          "贵州茅台 2024 合并 营业收入、营业成本、净利润、毛利率、净利率、净资产收益率"
+        ],
+        "evidence_ids": [
+          "R1",
+          "R2",
+          "R3",
+          "R4",
+          "R5",
+          "R6"
+        ],
+        "suggested_tools": [
+          "search_documents",
+          "get_evidence",
+          "calculate_financial"
+        ],
+        "priority": 1
+      },
+      {
+        "task_id": "T2",
+        "title": "现金流",
+        "objective": "按指定期间和合并口径核对经营活动、投资活动及筹资活动现金流量净额与净利润，并评估净现比所反映的现金质量",
+        "dimension": "现金流",
+        "metrics": [
+          "经营活动现金流量净额",
+          "投资活动现金流量净额",
+          "筹资活动现金流量净额",
+          "净利润",
+          "净现比"
+        ],
+        "depends_on": [],
+        "task_type": "research",
+        "queries": [
+          "贵州茅台 2024 合并 经营活动现金流量净额、投资活动现金流量净额、筹资活动现金流量净额、净利润、净现比"
+        ],
+        "evidence_ids": [
+          "R7",
+          "R8",
+          "R9",
+          "R3",
+          "R10"
+        ],
+        "suggested_tools": [
+          "search_documents",
+          "get_evidence",
+          "calculate_financial"
+        ],
+        "priority": 1
+      }
+    ],
+    "evidence_requirements": [
+      {
+        "requirement_id": "R1",
+        "company": "贵州茅台",
+        "period": "2024",
+        "scope": "合并",
+        "metric": "营业收入",
+        "evidence_type": "financial_fact",
+        "required": true,
+        "priority": "required",
+        "comparison": false
+      },
+      {
+        "requirement_id": "R2",
+        "company": "贵州茅台",
+        "period": "2024",
+        "scope": "合并",
+        "metric": "营业成本",
+        "evidence_type": "financial_fact",
+        "required": true,
+        "priority": "required",
+        "comparison": false
+      },
+      {
+        "requirement_id": "R3",
+        "company": "贵州茅台",
+        "period": "2024",
+        "scope": "合并",
+        "metric": "净利润",
+        "evidence_type": "financial_fact",
+        "required": true,
+        "priority": "required",
+        "comparison": false
+      },
+      {
+        "requirement_id": "R4",
+        "company": "贵州茅台",
+        "period": "2024",
+        "scope": "合并",
+        "metric": "毛利率",
+        "evidence_type": "disclosure",
+        "required": true,
+        "priority": "required",
+        "comparison": false
+      },
+      {
+        "requirement_id": "R5",
+        "company": "贵州茅台",
+        "period": "2024",
+        "scope": "合并",
+        "metric": "净利率",
+        "evidence_type": "disclosure",
+        "required": true,
+        "priority": "required",
+        "comparison": false
+      },
+      {
+        "requirement_id": "R6",
+        "company": "贵州茅台",
+        "period": "2024",
+        "scope": "合并",
+        "metric": "净资产收益率",
+        "evidence_type": "disclosure",
+        "required": true,
+        "priority": "required",
+        "comparison": false
+      },
+      {
+        "requirement_id": "R7",
+        "company": "贵州茅台",
+        "period": "2024",
+        "scope": "合并",
+        "metric": "经营活动现金流量净额",
+        "evidence_type": "financial_fact",
+        "required": true,
+        "priority": "required",
+        "comparison": false
+      },
+      {
+        "requirement_id": "R8",
+        "company": "贵州茅台",
+        "period": "2024",
+        "scope": "合并",
+        "metric": "投资活动现金流量净额",
+        "evidence_type": "financial_fact",
+        "required": true,
+        "priority": "required",
+        "comparison": false
+      },
+      {
+        "requirement_id": "R9",
+        "company": "贵州茅台",
+        "period": "2024",
+        "scope": "合并",
+        "metric": "筹资活动现金流量净额",
+        "evidence_type": "financial_fact",
+        "required": true,
+        "priority": "required",
+        "comparison": false
+      },
+      {
+        "requirement_id": "R10",
+        "company": "贵州茅台",
+        "period": "2024",
+        "scope": "合并",
+        "metric": "净现比",
+        "evidence_type": "disclosure",
+        "required": true,
+        "priority": "required",
+        "comparison": false
+      }
+    ],
+    "requested_metrics": [
+      "营业收入",
+      "营业成本",
+      "净利润",
+      "毛利率",
+      "净利率",
+      "净资产收益率",
+      "经营活动现金流量净额",
+      "投资活动现金流量净额",
+      "筹资活动现金流量净额",
+      "净现比"
+    ],
+    "batches": [
+      [
+        "T1",
+        "T2"
+      ]
+    ],
+    "report_outline": [
+      {
+        "title": "研究摘要",
+        "task_ids": [
+          "T1",
+          "T2"
+        ]
+      },
+      {
+        "title": "盈利能力",
+        "task_ids": [
+          "T1"
+        ]
+      },
+      {
+        "title": "现金流",
+        "task_ids": [
+          "T2"
+        ]
+      },
+      {
+        "title": "综合评价",
+        "task_ids": [
+          "T1",
+          "T2"
+        ]
+      },
+      {
+        "title": "证据来源与局限",
+        "task_ids": [
+          "T1",
+          "T2"
+        ]
+      }
+    ],
+    "assumptions": [],
+    "limitations": [
+      "目录仅确认候选文档，期间、口径和指标覆盖待检索核实。",
+      "未支持的计算只查询披露值，未披露则保留缺口。"
+    ],
+    "executed": true
+  },
+  "research_id": "10e6174930e241ea82c3eca9146a7d2b",
+  "tasks": [
+    {
+      "task_id": "T1",
+      "status": "partial",
+      "mode": "direct",
+      "start_ms": 0,
+      "end_ms": 15906,
+      "latency_ms": 15906,
+      "events": [
+        "search_documents",
+        "retrieve",
+        "search_documents",
+        "retrieve",
+        "calculate_financial",
+        "calculate_financial",
+        "chat",
+        "finish:stop"
+      ],
+      "usage": {
+        "calls": 1,
+        "tokens": 1349,
+        "tools": 4,
+        "searches": 2,
+        "reused": 0,
+        "unknown_usage": 0
+      },
+      "limitations": [
+        "未核实的必需证据 净资产收益率"
+      ],
+      "title": "盈利能力",
+      "depends_on": [],
+      "requirement_ids": [
+        "R1",
+        "R2",
+        "R3",
+        "R4",
+        "R5",
+        "R6"
+      ],
+      "results": [
+        {
+          "task": "analysis",
+          "status": "partial",
+          "answer": "披露贵州茅台2024年度合并利润表营业收入为170,899,152,276.34元（人民币）。 [G1]\n披露贵州茅台2024年度合并利润表营业成本为13,789,482,367.98元（人民币）。 [G2]\n披露贵州茅台2024年度合并利润表净利润为89,334,728,025.90元（人民币）。 [G3]\n证据未披露2024年合并口径的净资产收益率，无法核对该项水平。\n证据未提供2024年合并口径的毛利率、净利率披露值；按要求不自行推算，也不将其列为缺口。\n证据仅含合并利润表三项数据，未提供现金流相关数据，无法覆盖任务目标中的现金流分析。\n证据未提供经营风险与应对的披露内容，无法逐项区分。",
+          "limitations": [
+            "证据未披露2024年合并口径的净资产收益率，无法核对该项水平。",
+            "证据未提供2024年合并口径的毛利率、净利率披露值；按要求不自行推算，也不将其列为缺口。",
+            "证据仅含合并利润表三项数据，未提供现金流相关数据，无法覆盖任务目标中的现金流分析。",
+            "证据未提供经营风险与应对的披露内容，无法逐项区分。"
+          ],
+          "claims": [
+            {
+              "text": "披露贵州茅台2024年度合并利润表营业收入为170,899,152,276.34元（人民币）。",
+              "evidence_ids": [
+                "G1"
+              ]
+            },
+            {
+              "text": "披露贵州茅台2024年度合并利润表营业成本为13,789,482,367.98元（人民币）。",
+              "evidence_ids": [
+                "G2"
+              ]
+            },
+            {
+              "text": "披露贵州茅台2024年度合并利润表净利润为89,334,728,025.90元（人民币）。",
+              "evidence_ids": [
+                "G3"
+              ]
+            }
+          ],
+          "operands": [],
+          "calculation": null,
+          "scoped_calculations": [],
+          "citation_map": {
+            "E1": "G1",
+            "E2": "G2",
+            "E3": "G3"
+          }
+        },
+        {
+          "task": "calculation",
+          "status": "answered",
+          "answer": "毛利率为 91.93% [G1][G2]\n算式 (170899152276.34 − 13789482367.98) ÷ 170899152276.34 × 100%\n贵州茅台 合并 2024 营业收入 170,899,152,276.34 元 [G1]\n贵州茅台 合并 2024 营业成本 13,789,482,367.98 元 [G2]",
+          "limitations": [],
+          "claims": [],
+          "operands": [
+            {
+              "company": "贵州茅台",
+              "metric": "营业收入",
+              "period": "2024",
+              "value": "170,899,152,276.34",
+              "unit": "元",
+              "scope": "合并",
+              "evidence_ids": [
+                "G1"
+              ]
+            },
+            {
+              "company": "贵州茅台",
+              "metric": "营业成本",
+              "period": "2024",
+              "value": "13,789,482,367.98",
+              "unit": "元",
+              "scope": "合并",
+              "evidence_ids": [
+                "G2"
+              ]
+            }
+          ],
+          "calculation": {
+            "operation": "毛利率",
+            "value": "91.93",
+            "unit": "%",
+            "formula": "(170899152276.34 − 13789482367.98) ÷ 170899152276.34 × 100%",
+            "evidence_ids": [
+              "G1",
+              "G2"
+            ],
+            "scope": "合并"
+          },
+          "scoped_calculations": [],
+          "citation_map": {
+            "E1": "G1",
+            "E2": "G2"
+          }
+        },
+        {
+          "task": "calculation",
+          "status": "answered",
+          "answer": "净利率为 52.27% [G3][G1]\n算式 89334728025.90 ÷ 170899152276.34 × 100%\n贵州茅台 合并 2024 净利润 89,334,728,025.90 元 [G3]\n贵州茅台 合并 2024 营业收入 170,899,152,276.34 元 [G1]",
+          "limitations": [],
+          "claims": [],
+          "operands": [
+            {
+              "company": "贵州茅台",
+              "metric": "净利润",
+              "period": "2024",
+              "value": "89,334,728,025.90",
+              "unit": "元",
+              "scope": "合并",
+              "evidence_ids": [
+                "G3"
+              ]
+            },
+            {
+              "company": "贵州茅台",
+              "metric": "营业收入",
+              "period": "2024",
+              "value": "170,899,152,276.34",
+              "unit": "元",
+              "scope": "合并",
+              "evidence_ids": [
+                "G1"
+              ]
+            }
+          ],
+          "calculation": {
+            "operation": "净利率",
+            "value": "52.27",
+            "unit": "%",
+            "formula": "89334728025.90 ÷ 170899152276.34 × 100%",
+            "evidence_ids": [
+              "G3",
+              "G1"
+            ],
+            "scope": "合并"
+          },
+          "scoped_calculations": [],
+          "citation_map": {
+            "E1": "G1",
+            "E3": "G3"
+          }
+        }
+      ],
+      "evidence": [
+        {
+          "requirement_id": "R1",
+          "status": "satisfied",
+          "reason": "",
+          "evidence_ids": [
+            "G1"
+          ],
+          "value": "170,899,152,276.34",
+          "unit": "元",
+          "scope": "合并",
+          "period": "2024",
+          "formula": "",
+          "part": 0
+        },
+        {
+          "requirement_id": "R2",
+          "status": "satisfied",
+          "reason": "",
+          "evidence_ids": [
+            "G2"
+          ],
+          "value": "13,789,482,367.98",
+          "unit": "元",
+          "scope": "合并",
+          "period": "2024",
+          "formula": "",
+          "part": 0
+        },
+        {
+          "requirement_id": "R3",
+          "status": "satisfied",
+          "reason": "",
+          "evidence_ids": [
+            "G3"
+          ],
+          "value": "89,334,728,025.90",
+          "unit": "元",
+          "scope": "合并",
+          "period": "2024",
+          "formula": "",
+          "part": 0
+        },
+        {
+          "requirement_id": "R4",
+          "status": "satisfied",
+          "reason": "系统计算",
+          "evidence_ids": [
+            "G1",
+            "G2"
+          ],
+          "value": "91.93",
+          "unit": "%",
+          "scope": "合并",
+          "period": "2024",
+          "formula": "(170899152276.34 − 13789482367.98) ÷ 170899152276.34 × 100%",
+          "part": 1
+        },
+        {
+          "requirement_id": "R5",
+          "status": "satisfied",
+          "reason": "系统计算",
+          "evidence_ids": [
+            "G3",
+            "G1"
+          ],
+          "value": "52.27",
+          "unit": "%",
+          "scope": "合并",
+          "period": "2024",
+          "formula": "89334728025.90 ÷ 170899152276.34 × 100%",
+          "part": 2
+        },
+        {
+          "requirement_id": "R6",
+          "status": "missing",
+          "reason": "没有可核实的目标证据",
+          "evidence_ids": [],
+          "value": "",
+          "unit": "",
+          "scope": "",
+          "period": "",
+          "formula": "",
+          "part": 0
+        }
+      ],
+      "recovery": {
+        "attempted": true,
+        "before": [
+          {
+            "requirement_id": "R1",
+            "status": "missing",
+            "reason": "没有可核实的目标证据",
+            "evidence_ids": [],
+            "value": "",
+            "unit": "",
+            "scope": "",
+            "period": "",
+            "formula": "",
+            "part": 0,
+            "chunks": []
+          },
+          {
+            "requirement_id": "R2",
+            "status": "missing",
+            "reason": "没有可核实的目标证据",
+            "evidence_ids": [],
+            "value": "",
+            "unit": "",
+            "scope": "",
+            "period": "",
+            "formula": "",
+            "part": 0,
+            "chunks": []
+          },
+          {
+            "requirement_id": "R3",
+            "status": "missing",
+            "reason": "没有可核实的目标证据",
+            "evidence_ids": [],
+            "value": "",
+            "unit": "",
+            "scope": "",
+            "period": "",
+            "formula": "",
+            "part": 0,
+            "chunks": []
+          },
+          {
+            "requirement_id": "R4",
+            "status": "missing",
+            "reason": "没有可核实的目标证据",
+            "evidence_ids": [],
+            "value": "",
+            "unit": "",
+            "scope": "",
+            "period": "",
+            "formula": "",
+            "part": 0,
+            "chunks": []
+          },
+          {
+            "requirement_id": "R5",
+            "status": "missing",
+            "reason": "没有可核实的目标证据",
+            "evidence_ids": [],
+            "value": "",
+            "unit": "",
+            "scope": "",
+            "period": "",
+            "formula": "",
+            "part": 0,
+            "chunks": []
+          },
+          {
+            "requirement_id": "R6",
+            "status": "missing",
+            "reason": "没有可核实的目标证据",
+            "evidence_ids": [],
+            "value": "",
+            "unit": "",
+            "scope": "",
+            "period": "",
+            "formula": "",
+            "part": 0,
+            "chunks": []
+          }
+        ],
+        "protected_requirements": [],
+        "actions": [
+          {
+            "doc_id": "b4c065d9fd",
+            "query": "贵州茅台 2024 合并 财务报表 营业收入、营业成本、净利润、净资产收益率",
+            "outcome": "新候选"
+          }
+        ],
+        "query": "贵州茅台 2024 合并 财务报表 营业收入、营业成本、净利润、净资产收益率",
+        "doc_id": "b4c065d9fd",
+        "elapsed_ms": 0,
+        "stop": "已完成单轮补检",
+        "after": [
+          {
+            "requirement_id": "R1",
+            "status": "satisfied",
+            "reason": "",
+            "evidence_ids": [
+              "E1"
+            ],
+            "value": "170,899,152,276.34",
+            "unit": "元",
+            "scope": "合并",
+            "period": "2024",
+            "formula": "",
+            "part": 0,
+            "chunks": [
+              "b4c065d9fd#078334-8e7dd0"
+            ]
+          },
+          {
+            "requirement_id": "R2",
+            "status": "satisfied",
+            "reason": "",
+            "evidence_ids": [
+              "E2"
+            ],
+            "value": "13,789,482,367.98",
+            "unit": "元",
+            "scope": "合并",
+            "period": "2024",
+            "formula": "",
+            "part": 0,
+            "chunks": [
+              "b4c065d9fd#078334-8e7dd0"
+            ]
+          },
+          {
+            "requirement_id": "R3",
+            "status": "satisfied",
+            "reason": "",
+            "evidence_ids": [
+              "E3"
+            ],
+            "value": "89,334,728,025.90",
+            "unit": "元",
+            "scope": "合并",
+            "period": "2024",
+            "formula": "",
+            "part": 0,
+            "chunks": [
+              "b4c065d9fd#080013-d7e920"
+            ]
+          },
+          {
+            "requirement_id": "R4",
+            "status": "missing",
+            "reason": "没有可核实的目标证据",
+            "evidence_ids": [],
+            "value": "",
+            "unit": "",
+            "scope": "",
+            "period": "",
+            "formula": "",
+            "part": 0,
+            "chunks": []
+          },
+          {
+            "requirement_id": "R5",
+            "status": "missing",
+            "reason": "没有可核实的目标证据",
+            "evidence_ids": [],
+            "value": "",
+            "unit": "",
+            "scope": "",
+            "period": "",
+            "formula": "",
+            "part": 0,
+            "chunks": []
+          },
+          {
+            "requirement_id": "R6",
+            "status": "missing",
+            "reason": "没有可核实的目标证据",
+            "evidence_ids": [],
+            "value": "",
+            "unit": "",
+            "scope": "",
+            "period": "",
+            "formula": "",
+            "part": 0,
+            "chunks": []
+          }
+        ],
+        "recovered": [
+          "R1",
+          "R2",
+          "R3"
+        ],
+        "protected_lost": [],
+        "calculated": [
+          {
+            "metric": "毛利率",
+            "period": "2024",
+            "scope": "合并"
+          },
+          {
+            "metric": "净利率",
+            "period": "2024",
+            "scope": "合并"
+          }
+        ]
+      },
+      "dependencies": {}
+    },
+    {
+      "task_id": "T2",
+      "status": "completed",
+      "mode": "direct",
+      "start_ms": 15,
+      "end_ms": 15921,
+      "latency_ms": 15906,
+      "events": [
+        "search_documents",
+        "retrieve",
+        "search_documents",
+        "retrieve",
+        "calculate_financial",
+        "chat",
+        "finish:stop"
+      ],
+      "usage": {
+        "calls": 1,
+        "tokens": 1696,
+        "tools": 3,
+        "searches": 2,
+        "reused": 0,
+        "unknown_usage": 0
+      },
+      "limitations": [],
+      "title": "现金流",
+      "depends_on": [],
+      "requirement_ids": [
+        "R7",
+        "R8",
+        "R9",
+        "R3",
+        "R10"
+      ],
+      "results": [
+        {
+          "task": "analysis",
+          "status": "answered",
+          "answer": "披露贵州茅台2024年度合并现金流量表中经营活动产生的现金流量净额为92,463,692,168.43元。 [G4]\n披露贵州茅台2024年度合并现金流量表中投资活动产生的现金流量净额为-1,785,202,630.71元。 [G5]\n披露贵州茅台2024年度合并现金流量表中筹资活动产生的现金流量净额为-71,067,506,484.81元。 [G6]\n披露贵州茅台2024年度合并利润表中净利润为89,334,728,025.90元。 [G3]\n推断贵州茅台2024年度合并口径下经营活动现金流量净额高于净利润，净现比大于1，反映经营活动现金流入对利润的覆盖较充分；该判断仅基于上述两项披露数值，净现比由程序另行计算。 [G4][G3]",
+          "limitations": [],
+          "claims": [
+            {
+              "text": "披露贵州茅台2024年度合并现金流量表中经营活动产生的现金流量净额为92,463,692,168.43元。",
+              "evidence_ids": [
+                "G4"
+              ]
+            },
+            {
+              "text": "披露贵州茅台2024年度合并现金流量表中投资活动产生的现金流量净额为-1,785,202,630.71元。",
+              "evidence_ids": [
+                "G5"
+              ]
+            },
+            {
+              "text": "披露贵州茅台2024年度合并现金流量表中筹资活动产生的现金流量净额为-71,067,506,484.81元。",
+              "evidence_ids": [
+                "G6"
+              ]
+            },
+            {
+              "text": "披露贵州茅台2024年度合并利润表中净利润为89,334,728,025.90元。",
+              "evidence_ids": [
+                "G3"
+              ]
+            },
+            {
+              "text": "推断贵州茅台2024年度合并口径下经营活动现金流量净额高于净利润，净现比大于1，反映经营活动现金流入对利润的覆盖较充分；该判断仅基于上述两项披露数值，净现比由程序另行计算。",
+              "evidence_ids": [
+                "G4",
+                "G3"
+              ]
+            }
+          ],
+          "operands": [],
+          "calculation": null,
+          "scoped_calculations": [],
+          "citation_map": {
+            "E2": "G4",
+            "E3": "G5",
+            "E4": "G6",
+            "E5": "G3"
+          }
+        },
+        {
+          "task": "calculation",
+          "status": "answered",
+          "answer": "净现比为 1.04倍 [G4][G3]\n算式 92463692168.43 ÷ 89334728025.90\n贵州茅台 合并 2024 经营活动现金流量净额 92,463,692,168.43 元 [G4]\n贵州茅台 合并 2024 净利润 89,334,728,025.90 元 [G3]",
+          "limitations": [],
+          "claims": [],
+          "operands": [
+            {
+              "company": "贵州茅台",
+              "metric": "经营活动现金流量净额",
+              "period": "2024",
+              "value": "92,463,692,168.43",
+              "unit": "元",
+              "scope": "合并",
+              "evidence_ids": [
+                "G4"
+              ]
+            },
+            {
+              "company": "贵州茅台",
+              "metric": "净利润",
+              "period": "2024",
+              "value": "89,334,728,025.90",
+              "unit": "元",
+              "scope": "合并",
+              "evidence_ids": [
+                "G3"
+              ]
+            }
+          ],
+          "calculation": {
+            "operation": "净现比",
+            "value": "1.04",
+            "unit": "倍",
+            "formula": "92463692168.43 ÷ 89334728025.90",
+            "evidence_ids": [
+              "G4",
+              "G3"
+            ],
+            "scope": "合并"
+          },
+          "scoped_calculations": [],
+          "citation_map": {
+            "E2": "G4",
+            "E5": "G3"
+          }
+        }
+      ],
+      "evidence": [
+        {
+          "requirement_id": "R7",
+          "status": "satisfied",
+          "reason": "",
+          "evidence_ids": [
+            "G4"
+          ],
+          "value": "92,463,692,168.43",
+          "unit": "元",
+          "scope": "合并",
+          "period": "2024",
+          "formula": "",
+          "part": 0
+        },
+        {
+          "requirement_id": "R8",
+          "status": "satisfied",
+          "reason": "",
+          "evidence_ids": [
+            "G5"
+          ],
+          "value": "-1,785,202,630.71",
+          "unit": "元",
+          "scope": "合并",
+          "period": "2024",
+          "formula": "",
+          "part": 0
+        },
+        {
+          "requirement_id": "R9",
+          "status": "satisfied",
+          "reason": "",
+          "evidence_ids": [
+            "G6"
+          ],
+          "value": "-71,067,506,484.81",
+          "unit": "元",
+          "scope": "合并",
+          "period": "2024",
+          "formula": "",
+          "part": 0
+        },
+        {
+          "requirement_id": "R3",
+          "status": "satisfied",
+          "reason": "",
+          "evidence_ids": [
+            "G3"
+          ],
+          "value": "89,334,728,025.90",
+          "unit": "元",
+          "scope": "合并",
+          "period": "2024",
+          "formula": "",
+          "part": 0
+        },
+        {
+          "requirement_id": "R10",
+          "status": "satisfied",
+          "reason": "系统计算",
+          "evidence_ids": [
+            "G4",
+            "G3"
+          ],
+          "value": "1.04",
+          "unit": "倍",
+          "scope": "合并",
+          "period": "2024",
+          "formula": "92463692168.43 ÷ 89334728025.90",
+          "part": 1
+        }
+      ],
+      "recovery": {
+        "attempted": true,
+        "before": [
+          {
+            "requirement_id": "R7",
+            "status": "missing",
+            "reason": "没有可核实的目标证据",
+            "evidence_ids": [],
+            "value": "",
+            "unit": "",
+            "scope": "",
+            "period": "",
+            "formula": "",
+            "part": 0,
+            "chunks": []
+          },
+          {
+            "requirement_id": "R8",
+            "status": "missing",
+            "reason": "没有可核实的目标证据",
+            "evidence_ids": [],
+            "value": "",
+            "unit": "",
+            "scope": "",
+            "period": "",
+            "formula": "",
+            "part": 0,
+            "chunks": []
+          },
+          {
+            "requirement_id": "R9",
+            "status": "missing",
+            "reason": "没有可核实的目标证据",
+            "evidence_ids": [],
+            "value": "",
+            "unit": "",
+            "scope": "",
+            "period": "",
+            "formula": "",
+            "part": 0,
+            "chunks": []
+          },
+          {
+            "requirement_id": "R3",
+            "status": "missing",
+            "reason": "没有可核实的目标证据",
+            "evidence_ids": [],
+            "value": "",
+            "unit": "",
+            "scope": "",
+            "period": "",
+            "formula": "",
+            "part": 0,
+            "chunks": []
+          },
+          {
+            "requirement_id": "R10",
+            "status": "missing",
+            "reason": "没有可核实的目标证据",
+            "evidence_ids": [],
+            "value": "",
+            "unit": "",
+            "scope": "",
+            "period": "",
+            "formula": "",
+            "part": 0,
+            "chunks": []
+          }
+        ],
+        "protected_requirements": [],
+        "actions": [
+          {
+            "doc_id": "b4c065d9fd",
+            "query": "贵州茅台 2024 合并 财务报表 经营活动现金流量净额、投资活动现金流量净额、筹资活动现金流量净额、净利润",
+            "outcome": "新候选"
+          }
+        ],
+        "query": "贵州茅台 2024 合并 财务报表 经营活动现金流量净额、投资活动现金流量净额、筹资活动现金流量净额、净利润",
+        "doc_id": "b4c065d9fd",
+        "elapsed_ms": 0,
+        "stop": "已完成单轮补检",
+        "after": [
+          {
+            "requirement_id": "R7",
+            "status": "satisfied",
+            "reason": "",
+            "evidence_ids": [
+              "E2"
+            ],
+            "value": "92,463,692,168.43",
+            "unit": "元",
+            "scope": "合并",
+            "period": "2024",
+            "formula": "",
+            "part": 0,
+            "chunks": [
+              "b4c065d9fd#084248-8812c4"
+            ]
+          },
+          {
+            "requirement_id": "R8",
+            "status": "satisfied",
+            "reason": "",
+            "evidence_ids": [
+              "E3"
+            ],
+            "value": "-1,785,202,630.71",
+            "unit": "元",
+            "scope": "合并",
+            "period": "2024",
+            "formula": "",
+            "part": 0,
+            "chunks": [
+              "b4c065d9fd#085139-5ac9a5"
+            ]
+          },
+          {
+            "requirement_id": "R9",
+            "status": "satisfied",
+            "reason": "",
+            "evidence_ids": [
+              "E4"
+            ],
+            "value": "-71,067,506,484.81",
+            "unit": "元",
+            "scope": "合并",
+            "period": "2024",
+            "formula": "",
+            "part": 0,
+            "chunks": [
+              "b4c065d9fd#085631-14579e"
+            ]
+          },
+          {
+            "requirement_id": "R3",
+            "status": "satisfied",
+            "reason": "",
+            "evidence_ids": [
+              "E5"
+            ],
+            "value": "89,334,728,025.90",
+            "unit": "元",
+            "scope": "合并",
+            "period": "2024",
+            "formula": "",
+            "part": 0,
+            "chunks": [
+              "b4c065d9fd#080013-d7e920"
+            ]
+          },
+          {
+            "requirement_id": "R10",
+            "status": "missing",
+            "reason": "没有可核实的目标证据",
+            "evidence_ids": [],
+            "value": "",
+            "unit": "",
+            "scope": "",
+            "period": "",
+            "formula": "",
+            "part": 0,
+            "chunks": []
+          }
+        ],
+        "recovered": [
+          "R7",
+          "R8",
+          "R9",
+          "R3"
+        ],
+        "protected_lost": [],
+        "calculated": [
+          {
+            "metric": "净现比",
+            "period": "2024",
+            "scope": "合并"
+          }
+        ]
+      },
+      "dependencies": {}
+    }
+  ],
+  "summary": {
+    "workers": 3,
+    "limits": {
+      "workers": 3,
+      "calls": 22,
+      "tools": 18,
+      "searches": 12,
+      "tokens": 63904,
+      "task_timeout": 90.0,
+      "timeout": 240.0
+    },
+    "usage": {
+      "calls": 3,
+      "tokens": 5245,
+      "tools": 7,
+      "searches": 4,
+      "reused": 0,
+      "unknown_usage": 0
+    },
+    "prior_calls": 1,
+    "elapsed_ms": 15984,
+    "tasks": [
+      {
+        "task_id": "T1",
+        "status": "partial",
+        "mode": "direct",
+        "start_ms": 0,
+        "end_ms": 15906,
+        "latency_ms": 15906,
+        "events": [
+          "search_documents",
+          "retrieve",
+          "search_documents",
+          "retrieve",
+          "calculate_financial",
+          "calculate_financial",
+          "chat",
+          "finish:stop"
+        ],
+        "usage": {
+          "calls": 1,
+          "tokens": 1349,
+          "tools": 4,
+          "searches": 2,
+          "reused": 0,
+          "unknown_usage": 0
+        },
+        "limitations": [
+          "未核实的必需证据 净资产收益率"
+        ]
+      },
+      {
+        "task_id": "T2",
+        "status": "completed",
+        "mode": "direct",
+        "start_ms": 15,
+        "end_ms": 15921,
+        "latency_ms": 15906,
+        "events": [
+          "search_documents",
+          "retrieve",
+          "search_documents",
+          "retrieve",
+          "calculate_financial",
+          "chat",
+          "finish:stop"
+        ],
+        "usage": {
+          "calls": 1,
+          "tokens": 1696,
+          "tools": 3,
+          "searches": 2,
+          "reused": 0,
+          "unknown_usage": 0
+        },
+        "limitations": []
+      }
+    ],
+    "citations": 6,
+    "useful": 2
+  },
+  "limitations": [
+    "目录仅确认候选文档，期间、口径和指标覆盖待检索核实。",
+    "未支持的计算只查询披露值，未披露则保留缺口。"
+  ],
+  "report": {
+    "mode": "llm",
+    "usage": {
+      "calls": 1,
+      "tokens": 600,
+      "unknown_usage": 0,
+      "reason": ""
+    },
+    "rejected": 0,
+    "coverage": [
+      {
+        "company": "贵州茅台",
+        "period": "2024",
+        "scope": "合并",
+        "metric": "营业收入",
+        "status": "verified",
+        "items": [
+          "F1"
+        ]
+      },
+      {
+        "company": "贵州茅台",
+        "period": "2024",
+        "scope": "合并",
+        "metric": "营业成本",
+        "status": "verified",
+        "items": [
+          "F2"
+        ]
+      },
+      {
+        "company": "贵州茅台",
+        "period": "2024",
+        "scope": "合并",
+        "metric": "净利润",
+        "status": "verified",
+        "items": [
+          "F3"
+        ]
+      },
+      {
+        "company": "贵州茅台",
+        "period": "2024",
+        "scope": "合并",
+        "metric": "毛利率",
+        "status": "verified",
+        "items": [
+          "C1"
+        ]
+      },
+      {
+        "company": "贵州茅台",
+        "period": "2024",
+        "scope": "合并",
+        "metric": "净利率",
+        "status": "verified",
+        "items": [
+          "C2"
+        ]
+      },
+      {
+        "company": "贵州茅台",
+        "period": "2024",
+        "scope": "合并",
+        "metric": "净资产收益率",
+        "status": "missing",
+        "items": []
+      },
+      {
+        "company": "贵州茅台",
+        "period": "2024",
+        "scope": "合并",
+        "metric": "经营活动现金流量净额",
+        "status": "verified",
+        "items": [
+          "F4"
+        ]
+      },
+      {
+        "company": "贵州茅台",
+        "period": "2024",
+        "scope": "合并",
+        "metric": "投资活动现金流量净额",
+        "status": "verified",
+        "items": [
+          "F5"
+        ]
+      },
+      {
+        "company": "贵州茅台",
+        "period": "2024",
+        "scope": "合并",
+        "metric": "筹资活动现金流量净额",
+        "status": "verified",
+        "items": [
+          "F6"
+        ]
+      },
+      {
+        "company": "贵州茅台",
+        "period": "2024",
+        "scope": "合并",
+        "metric": "净现比",
+        "status": "verified",
+        "items": [
+          "C3"
+        ]
+      }
+    ],
+    "render_verified": true,
+    "evidence": {
+      "F1": {
+        "id": "F1",
+        "task": "T1",
+        "company": "贵州茅台",
+        "period": "2024",
+        "scope": "合并",
+        "metric": "营业收入",
+        "value": "170,899,152,276.34",
+        "unit": "元",
+        "refs": [
+          "G1"
+        ],
+        "formula": "",
+        "quote": "",
+        "operands": []
+      },
+      "F2": {
+        "id": "F2",
+        "task": "T1",
+        "company": "贵州茅台",
+        "period": "2024",
+        "scope": "合并",
+        "metric": "营业成本",
+        "value": "13,789,482,367.98",
+        "unit": "元",
+        "refs": [
+          "G2"
+        ],
+        "formula": "",
+        "quote": "",
+        "operands": []
+      },
+      "F3": {
+        "id": "F3",
+        "task": "T1",
+        "company": "贵州茅台",
+        "period": "2024",
+        "scope": "合并",
+        "metric": "净利润",
+        "value": "89,334,728,025.90",
+        "unit": "元",
+        "refs": [
+          "G3"
+        ],
+        "formula": "",
+        "quote": "",
+        "operands": []
+      },
+      "C1": {
+        "id": "C1",
+        "task": "T1",
+        "company": "贵州茅台",
+        "period": "2024",
+        "scope": "合并",
+        "metric": "毛利率",
+        "value": "91.93",
+        "unit": "%",
+        "refs": [
+          "G1",
+          "G2"
+        ],
+        "formula": "(170899152276.34 − 13789482367.98) ÷ 170899152276.34 × 100%",
+        "quote": "",
+        "operands": [
+          {
+            "company": "贵州茅台",
+            "metric": "营业收入",
+            "period": "2024",
+            "value": "170,899,152,276.34",
+            "unit": "元",
+            "scope": "合并",
+            "evidence_ids": [
+              "G1"
+            ]
+          },
+          {
+            "company": "贵州茅台",
+            "metric": "营业成本",
+            "period": "2024",
+            "value": "13,789,482,367.98",
+            "unit": "元",
+            "scope": "合并",
+            "evidence_ids": [
+              "G2"
+            ]
+          }
+        ]
+      },
+      "C2": {
+        "id": "C2",
+        "task": "T1",
+        "company": "贵州茅台",
+        "period": "2024",
+        "scope": "合并",
+        "metric": "净利率",
+        "value": "52.27",
+        "unit": "%",
+        "refs": [
+          "G3",
+          "G1"
+        ],
+        "formula": "89334728025.90 ÷ 170899152276.34 × 100%",
+        "quote": "",
+        "operands": [
+          {
+            "company": "贵州茅台",
+            "metric": "净利润",
+            "period": "2024",
+            "value": "89,334,728,025.90",
+            "unit": "元",
+            "scope": "合并",
+            "evidence_ids": [
+              "G3"
+            ]
+          },
+          {
+            "company": "贵州茅台",
+            "metric": "营业收入",
+            "period": "2024",
+            "value": "170,899,152,276.34",
+            "unit": "元",
+            "scope": "合并",
+            "evidence_ids": [
+              "G1"
+            ]
+          }
+        ]
+      },
+      "F4": {
+        "id": "F4",
+        "task": "T2",
+        "company": "贵州茅台",
+        "period": "2024",
+        "scope": "合并",
+        "metric": "经营活动现金流量净额",
+        "value": "92,463,692,168.43",
+        "unit": "元",
+        "refs": [
+          "G4"
+        ],
+        "formula": "",
+        "quote": "",
+        "operands": []
+      },
+      "F5": {
+        "id": "F5",
+        "task": "T2",
+        "company": "贵州茅台",
+        "period": "2024",
+        "scope": "合并",
+        "metric": "投资活动现金流量净额",
+        "value": "-1,785,202,630.71",
+        "unit": "元",
+        "refs": [
+          "G5"
+        ],
+        "formula": "",
+        "quote": "",
+        "operands": []
+      },
+      "F6": {
+        "id": "F6",
+        "task": "T2",
+        "company": "贵州茅台",
+        "period": "2024",
+        "scope": "合并",
+        "metric": "筹资活动现金流量净额",
+        "value": "-71,067,506,484.81",
+        "unit": "元",
+        "refs": [
+          "G6"
+        ],
+        "formula": "",
+        "quote": "",
+        "operands": []
+      },
+      "C3": {
+        "id": "C3",
+        "task": "T2",
+        "company": "贵州茅台",
+        "period": "2024",
+        "scope": "合并",
+        "metric": "净现比",
+        "value": "1.04",
+        "unit": "倍",
+        "refs": [
+          "G4",
+          "G3"
+        ],
+        "formula": "92463692168.43 ÷ 89334728025.90",
+        "quote": "",
+        "operands": [
+          {
+            "company": "贵州茅台",
+            "metric": "经营活动现金流量净额",
+            "period": "2024",
+            "value": "92,463,692,168.43",
+            "unit": "元",
+            "scope": "合并",
+            "evidence_ids": [
+              "G4"
+            ]
+          },
+          {
+            "company": "贵州茅台",
+            "metric": "净利润",
+            "period": "2024",
+            "value": "89,334,728,025.90",
+            "unit": "元",
+            "scope": "合并",
+            "evidence_ids": [
+              "G3"
+            ]
+          }
+        ]
+      }
+    },
+    "limitations": [
+      "贵州茅台 2024 合并净资产收益率未核实",
+      "请补充贵州茅台 2024 合并净资产收益率的原文，包含期间、口径及相关单位。",
+      "部分子任务未完成或仍有口径限制，仅列出已核实的结果。"
+    ],
+    "summary": [
+      {
+        "text": "贵州茅台 2024年 合并口径毛利率为91.93%。",
+        "ids": [
+          "C1"
+        ]
+      },
+      {
+        "text": "贵州茅台 2024年 合并口径净利率为52.27%。",
+        "ids": [
+          "C2"
+        ]
+      },
+      {
+        "text": "贵州茅台 2024年 合并口径净现比为1.04倍。经营活动现金流量净额高于净利润。",
+        "ids": [
+          "C3"
+        ]
+      }
+    ],
+    "sections": {
+      "T1": [
+        {
+          "text": "贵州茅台 2024年 合并口径毛利率为91.93%。",
+          "ids": [
+            "C1"
+          ]
+        },
+        {
+          "text": "贵州茅台 2024年 合并口径净利率为52.27%。",
+          "ids": [
+            "C2"
+          ]
+        }
+      ],
+      "T2": [
+        {
+          "text": "贵州茅台 2024年 合并口径经营活动现金流量净额为92,463,692,168.43元。现金净流入。",
+          "ids": [
+            "F4"
+          ]
+        },
+        {
+          "text": "贵州茅台 2024年 合并口径净现比为1.04倍。经营活动现金流量净额高于净利润。",
+          "ids": [
+            "C3"
+          ]
+        }
+      ]
+    },
+    "markdown": "# 贵州茅台财务研究报告\n\n研究问题　分析贵州茅台2024年合并口径的盈利能力、现金流，生成研究报告\n\n## 摘要\n\n- 计算 · 贵州茅台 2024年 合并口径毛利率为91.93%。 [G1] [G2]\n- 计算 · 贵州茅台 2024年 合并口径净利率为52.27%。 [G3] [G1]\n- 计算 · 贵州茅台 2024年 合并口径净现比为1.04倍。经营活动现金流量净额高于净利润。 [G4] [G3]\n\n## 核心财务指标\n\n| 公司、期间与口径 | 指标 | 数值 | 依据 |\n|---|---|---:|---|\n| 贵州茅台 2024年 合并口径 | 营业收入 | 170,899,152,276.34元 | 披露 [G1] |\n| 贵州茅台 2024年 合并口径 | 营业成本 | 13,789,482,367.98元 | 披露 [G2] |\n| 贵州茅台 2024年 合并口径 | 净利润 | 89,334,728,025.90元 | 披露 [G3] |\n| 贵州茅台 2024年 合并口径 | 毛利率 | 91.93% | 计算 [G1] [G2] |\n| 贵州茅台 2024年 合并口径 | 净利率 | 52.27% | 计算 [G3] [G1] |\n| 贵州茅台 2024年 合并口径 | 经营活动现金流量净额 | 92,463,692,168.43元 | 披露 [G4] |\n| 贵州茅台 2024年 合并口径 | 投资活动现金流量净额 | -1,785,202,630.71元 | 披露 [G5] |\n| 贵州茅台 2024年 合并口径 | 筹资活动现金流量净额 | -71,067,506,484.81元 | 披露 [G6] |\n| 贵州茅台 2024年 合并口径 | 净现比 | 1.04倍 | 计算 [G4] [G3] |\n\n## 分析\n\n### 盈利能力\n\n- 计算 · 贵州茅台 2024年 合并口径毛利率为91.93%。 [G1] [G2]\n- 计算 · 贵州茅台 2024年 合并口径净利率为52.27%。 [G3] [G1]\n\n### 现金流\n\n- 披露 · 贵州茅台 2024年 合并口径经营活动现金流量净额为92,463,692,168.43元。现金净流入。 [G4]\n- 计算 · 贵州茅台 2024年 合并口径净现比为1.04倍。经营活动现金流量净额高于净利润。 [G4] [G3]\n\n## 计算明细\n\n- 贵州茅台 2024年 合并口径毛利率（2024年营业收入170,899,152,276.34元、2024年营业成本13,789,482,367.98元） (170899152276.34 − 13789482367.98) ÷ 170899152276.34 × 100% = 91.93% [G1] [G2]\n- 贵州茅台 2024年 合并口径净利率（2024年净利润89,334,728,025.90元、2024年营业收入170,899,152,276.34元） 89334728025.90 ÷ 170899152276.34 × 100% = 52.27% [G3] [G1]\n- 贵州茅台 2024年 合并口径净现比（2024年经营活动现金流量净额92,463,692,168.43元、2024年净利润89,334,728,025.90元） 92463692168.43 ÷ 89334728025.90 = 1.04倍 [G4] [G3]\n\n## 研究局限\n\n- 贵州茅台 2024 合并净资产收益率未核实\n- 请补充贵州茅台 2024 合并净资产收益率的原文，包含期间、口径及相关单位。\n- 部分子任务未完成或仍有口径限制，仅列出已核实的结果。\n\n## 来源\n\n- [G1] 《贵州茅台酒股份有限公司2024年年度报告》第63页 · 第十节 财务报告 &gt; 二、财务报表\n- [G2] 《贵州茅台酒股份有限公司2024年年度报告》第63页 · 第十节 财务报告 &gt; 二、财务报表\n- [G3] 《贵州茅台酒股份有限公司2024年年度报告》第63、64页 · 第十节 财务报告 &gt; 二、财务报表\n- [G4] 《贵州茅台酒股份有限公司2024年年度报告》第66、67页 · 第十节 财务报告 &gt; 二、财务报表\n- [G5] 《贵州茅台酒股份有限公司2024年年度报告》第66、67页 · 第十节 财务报告 &gt; 二、财务报表\n- [G6] 《贵州茅台酒股份有限公司2024年年度报告》第66、67页 · 第十节 财务报告 &gt; 二、财务报表"
+  },
+  "original_query": "继续上次贵州茅台的研究，综合分析盈利能力和现金流，生成研究报告",
+  "resolved_query": "分析贵州茅台2024年合并口径的盈利能力、现金流，生成研究报告",
+  "memory": {
+    "original_query": "继续上次贵州茅台的研究，综合分析盈利能力和现金流，生成研究报告",
+    "resolved_query": "分析贵州茅台2024年合并口径的盈利能力、现金流，生成研究报告",
+    "turn_id": 2,
+    "used": true,
+    "handled_direct": false,
+    "needs_clarification": false,
+    "inherited_fields": [
+      "period",
+      "scope"
+    ],
+    "overridden_fields": [
+      "company",
+      "metrics"
+    ],
+    "preferences_applied": [],
+    "resolution": {
+      "original_query": "继续上次贵州茅台的研究，综合分析盈利能力和现金流，生成研究报告",
+      "resolved_query": "分析贵州茅台2024年合并口径的盈利能力、现金流，生成研究报告",
+      "is_followup": true,
+      "inherited_fields": [
+        "period",
+        "scope"
+      ],
+      "overridden_fields": [
+        "company",
+        "metrics"
+      ],
+      "needs_clarification": false,
+      "clarification": "",
+      "memory_context": {
+        "session_context": {
+          "current_companies": [
+            "贵州茅台"
+          ],
+          "current_periods": [
+            "2024"
+          ],
+          "current_metrics": [
+            "营业收入"
+          ],
+          "current_dimensions": [
+            "盈利能力",
+            "现金流"
+          ],
+          "current_scope": "合并",
+          "current_document_ids": [
+            "b4c065d9fd"
+          ],
+          "pending_clarification": "",
+          "recent_messages": [
+            {
+              "role": "user",
+              "content": "贵州茅台2024年合并口径的营业收入是多少元？"
+            },
+            {
+              "role": "assistant",
+              "content": "贵州茅台2024年合并口径营业收入为170,899,152,276.34元。 [E1]"
+            }
+          ],
+          "company_candidates": [
+            "贵州茅台"
+          ]
+        },
+        "preferences": {},
+        "research_context": {
+          "history_used": true,
+          "previous": {
+            "companies": [
+              "贵州茅台"
+            ],
+            "periods": [
+              "2024"
+            ],
+            "dimensions": [
+              "盈利能力",
+              "成长能力"
+            ],
+            "metrics": [
+              "营业收入"
+            ],
+            "summary": "贵州茅台（2024）盈利能力、成长能力、营业收入；状态：answered"
+          },
+          "themes": [
+            {
+              "theme_id": "th_f027dd9b595643c2",
+              "name": "贵州茅台",
+              "kind": "company",
+              "score": 0.352
+            },
+            {
+              "theme_id": "th_3ce83db035364a84",
+              "name": "盈利能力",
+              "kind": "topic",
+              "score": 0.352
+            },
+            {
+              "theme_id": "th_ad1f1b82efe44255",
+              "name": "成长能力",
+              "kind": "topic",
+              "score": 0.057
+            }
+          ]
+        },
+        "memory_ids": [
+          "mem_c72f718363a843aa",
+          "mem_413a1b25a45d4844"
+        ],
+        "episodes": [
+          {
+            "episode_id": "ep_2935a18d81f622f8",
+            "user_id": "review",
+            "session_id": "a",
+            "companies": [
+              "贵州茅台"
+            ],
+            "periods": [
+              "2024"
+            ],
+            "metrics": [
+              "营业收入"
+            ],
+            "dimensions": [
+              "盈利能力",
+              "成长能力"
+            ],
+            "scope": [
+              "合并"
+            ],
+            "document_ids": [
+              "b4c065d9fd"
+            ],
+            "intent": "fact",
+            "research_status": "answered",
+            "summary": "贵州茅台（2024）盈利能力、成长能力、营业收入；状态：answered",
+            "source_message_ids": [
+              "msg_213de0d51b6ac18d",
+              "msg_345a61669b2f1404"
+            ],
+            "created_at": "2026-12-23T02:04:06+00:00",
+            "updated_at": "2026-12-23T02:04:06+00:00",
+            "dedupe_key": "a|1|2935a18d81f622f8"
+          }
+        ],
+        "messages": []
+      },
+      "memory_trace": {
+        "trace_id": "tr_a7b12ccac3644dbe",
+        "used": true,
+        "query": "继续上次贵州茅台的研究，综合分析盈利能力和现金流，生成研究报告",
+        "resolved_query": "分析贵州茅台2024年合并口径的盈利能力、现金流，生成研究报告",
+        "is_followup": true,
+        "memory_ids": [
+          "mem_c72f718363a843aa",
+          "mem_413a1b25a45d4844"
+        ],
+        "levels": [
+          "theme",
+          "semantic",
+          "episode"
+        ],
+        "candidate_counts": {
+          "themes": 4,
+          "semantics": 2,
+          "episodes": 1
+        },
+        "expanded": [
+          {
+            "level": "theme",
+            "reason": "top 3 个主题候选"
+          },
+          {
+            "level": "semantic",
+            "reason": "召回 2 条原子记忆"
+          },
+          {
+            "level": "episode",
+            "reason": "历史引用或当前字段不足，展开研究事件"
+          }
+        ],
+        "stop_reason": "history_episode_selected",
+        "inherited_fields": [
+          "period",
+          "scope"
+        ],
+        "overridden_fields": [
+          "company",
+          "metrics"
+        ],
+        "conflicts": [],
+        "needs_clarification": false,
+        "elapsed_ms": 4899.15,
+        "extra_llm_calls": 0,
+        "embedding_calls": 1,
+        "context_tokens": 772,
+        "turn_id": 2,
+        "writes": [
+          {
+            "op": "EPISODE_ADD",
+            "episode_id": "ep_db2edaed0c43eef7"
+          },
+          {
+            "op": "ADD",
+            "memory_id": "mem_4d88a205221641a3",
+            "category": "research_history",
+            "key": "history",
+            "value": "贵州茅台（2024）盈利能力、现金流、营业收入、营业成本、净利润、毛利率、净利率、净资产收益率、经营活动现金流量净额、投资活动现金流量净额、筹资活动现金流量净额、净现比；状态：partial"
+          },
+          {
+            "op": "ADD",
+            "memory_id": "mem_962c9654f1c44ddf",
+            "category": "pending_context",
+            "key": "pending",
+            "value": "贵州茅台（2024）盈利能力、现金流、营业收入、营业成本、净利润、毛利率、净利率、净资产收益率、经营活动现金流量净额、投资活动现金流量净额、筹资活动现金流量净额、净现比；状态：partial（待补充）"
+          }
+        ],
+        "degraded": false,
+        "degraded_reason": ""
+      },
+      "handled_direct": false,
+      "direct_answer": "",
+      "resolved_session_context": {
+        "current_companies": [
+          "贵州茅台"
+        ],
+        "current_periods": [
+          "2024"
+        ],
+        "current_metrics": [
+          "营业收入"
+        ],
+        "current_dimensions": [
+          "盈利能力",
+          "现金流"
+        ],
+        "current_scope": "合并",
+        "current_document_ids": [
+          "b4c065d9fd"
+        ],
+        "pending_clarification": "",
+        "recent_messages": [
+          {
+            "role": "user",
+            "content": "贵州茅台2024年合并口径的营业收入是多少元？"
+          },
+          {
+            "role": "assistant",
+            "content": "贵州茅台2024年合并口径营业收入为170,899,152,276.34元。 [E1]"
+          }
+        ],
+        "company_candidates": [
+          "贵州茅台"
+        ]
+      },
+      "preferences_applied": [],
+      "turn_id": 2
+    },
+    "trace": {
+      "trace_id": "tr_a7b12ccac3644dbe",
+      "used": true,
+      "query": "继续上次贵州茅台的研究，综合分析盈利能力和现金流，生成研究报告",
+      "resolved_query": "分析贵州茅台2024年合并口径的盈利能力、现金流，生成研究报告",
+      "is_followup": true,
+      "memory_ids": [
+        "mem_c72f718363a843aa",
+        "mem_413a1b25a45d4844"
+      ],
+      "levels": [
+        "theme",
+        "semantic",
+        "episode"
+      ],
+      "candidate_counts": {
+        "themes": 4,
+        "semantics": 2,
+        "episodes": 1
+      },
+      "expanded": [
+        {
+          "level": "theme",
+          "reason": "top 3 个主题候选"
+        },
+        {
+          "level": "semantic",
+          "reason": "召回 2 条原子记忆"
+        },
+        {
+          "level": "episode",
+          "reason": "历史引用或当前字段不足，展开研究事件"
+        }
+      ],
+      "stop_reason": "history_episode_selected",
+      "inherited_fields": [
+        "period",
+        "scope"
+      ],
+      "overridden_fields": [
+        "company",
+        "metrics"
+      ],
+      "conflicts": [],
+      "needs_clarification": false,
+      "elapsed_ms": 4899.15,
+      "extra_llm_calls": 0,
+      "embedding_calls": 1,
+      "context_tokens": 772,
+      "turn_id": 2,
+      "writes": [
+        {
+          "op": "EPISODE_ADD",
+          "episode_id": "ep_db2edaed0c43eef7"
+        },
+        {
+          "op": "ADD",
+          "memory_id": "mem_4d88a205221641a3",
+          "category": "research_history",
+          "key": "history",
+          "value": "贵州茅台（2024）盈利能力、现金流、营业收入、营业成本、净利润、毛利率、净利率、净资产收益率、经营活动现金流量净额、投资活动现金流量净额、筹资活动现金流量净额、净现比；状态：partial"
+        },
+        {
+          "op": "ADD",
+          "memory_id": "mem_962c9654f1c44ddf",
+          "category": "pending_context",
+          "key": "pending",
+          "value": "贵州茅台（2024）盈利能力、现金流、营业收入、营业成本、净利润、毛利率、净利率、净资产收益率、经营活动现金流量净额、投资活动现金流量净额、筹资活动现金流量净额、净现比；状态：partial（待补充）"
+        }
+      ],
+      "degraded": false,
+      "degraded_reason": ""
+    }
+  }
+}

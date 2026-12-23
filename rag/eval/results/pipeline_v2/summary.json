@@ -1,0 +1,44 @@
+{
+  "rows": 48,
+  "issues": {
+    "ok": 41,
+    "rerank": 1,
+    "ambiguous": 5,
+    "partial": 1
+  },
+  "status": {
+    "answered": 42,
+    "ambiguous": 5,
+    "partial": 1
+  },
+  "chat_calls": 48,
+  "rerank_fallbacks": 0,
+  "metrics": {
+    "task_ok": 48,
+    "recall": 48,
+    "ranked": 47,
+    "retained": 47,
+    "cited": 47,
+    "strict_success": 41
+  },
+  "fact": {
+    "rows": 28,
+    "number": 27,
+    "unit": 27,
+    "strict": 27
+  },
+  "growth": {
+    "rows": 10,
+    "operands": 10,
+    "rate": 4,
+    "strict": 4
+  },
+  "analysis": {
+    "rows": 10,
+    "strict": 10
+  },
+  "model": "deepseek-flash",
+  "workers": 4,
+  "k": 5,
+  "candidate_k": 30
+}

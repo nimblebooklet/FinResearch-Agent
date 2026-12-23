@@ -1,0 +1,64 @@
+# 项目配置单一事实来源：依赖、包发现、工具配置都在这里。
+# 安装：python -m pip install -e ".[dev]"（需联网拉取构建依赖与运行依赖）
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "finresearch-agent"
+version = "0.2.0"
+description = "企业财报智能研究 Agent：Agentic RAG、研究规划、分层记忆与可追溯财务分析"
+readme = "README.md"
+requires-python = ">=3.11"
+keywords = ["agentic-rag", "langgraph", "financial-analysis", "long-term-memory", "fastapi"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Framework :: FastAPI",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+    "fastapi>=0.115,<1",
+    "uvicorn>=0.32,<1",
+    "pypdf>=7.0,<8",
+    "pdfplumber>=0.11,<1",
+    "numpy>=1.26,<3",
+    "langgraph>=1.0,<2",
+    "pydantic>=2.7,<3",
+]
+
+[project.optional-dependencies]
+dev = [
+    "httpx>=0.27,<1",
+    "pytest>=8",
+    "ruff>=0.6",
+]
+
+[project.urls]
+Homepage = "https://github.com/nimblebooklet/FinResearch-Agent"
+Repository = "https://github.com/nimblebooklet/FinResearch-Agent"
+Issues = "https://github.com/nimblebooklet/FinResearch-Agent/issues"
+
+# 只装运行所需顶层包；tests 与 data 不参与安装
+[tool.setuptools.packages.find]
+include = ["rag*", "graph*", "memory*", "agent*", "llm*", "storage*", "utils*", "config*", "backend*"]
+exclude = ["*.tests", "*.tests.*", "tests", "tests.*"]
+
+[tool.setuptools.package-data]
+"agent" = ["prompts/*.md", "eval/*.jsonl", "eval/*.json"]
+"agent.planner" = ["domain.json"]
+"rag.generator" = ["prompts/*.md"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]

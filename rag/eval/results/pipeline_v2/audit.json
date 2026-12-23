@@ -1,0 +1,93 @@
+{
+  "frozen_sha256": {
+    "rag/eval/e2e_eval.py": "d9507e32f80dbe1b43e6438edc61ec66b6cc564e53dac37114c89e2dc5b1af64",
+    "rag/generator/eval/metrics.py": "4dc291e2ff3dcf12ca587a7059c6f77850cf6179b11df371c162f97e8c75124b",
+    "rag/generator/eval/dataset.py": "88419449eb7a9c015ff90aa911fbcf031e91c33b38c1f8817bb23670d15bb744",
+    "tests/fixtures/qa_set_v2.jsonl": "0c1479937a1b93bc93d93145b40ac5688c8be071594ae2878927a1287bb58252",
+    "rag/generator/tests/fixtures/domain_cases.jsonl": "0ca8db4ba200492e3a9d135b2e18a5ba82a2719b5c5a0a53e8e3bf501e437e12"
+  },
+  "identical_questions_and_sources": 48,
+  "replayed_rows": 48,
+  "original": {
+    "answers": 28,
+    "strict": 27,
+    "facts_value_unit_and_citation": 26,
+    "trials": [],
+    "calculations": [
+      "v2_g002",
+      "v2_g006",
+      "v2_g004",
+      "v2_g011",
+      "v2_g010"
+    ],
+    "unconfirmed_link": [
+      "dom_analysis_03",
+      "dom_analysis_04",
+      "dom_analysis_06",
+      "dom_analysis_10"
+    ],
+    "mean_latency_ms": 19291.1
+  },
+  "current": {
+    "answers": 42,
+    "strict": 41,
+    "facts_value_unit_and_citation": 27,
+    "trials": [
+      "v2_g008",
+      "v2_g012",
+      "v2_g013"
+    ],
+    "calculations": [
+      "v2_g002",
+      "v2_g006",
+      "v2_g011",
+      "v2_g010"
+    ],
+    "unconfirmed_link": [
+      "dom_analysis_03",
+      "dom_analysis_04",
+      "dom_analysis_06",
+      "dom_analysis_08",
+      "dom_analysis_10"
+    ],
+    "mean_latency_ms": 18390.7
+  },
+  "gained": [
+    "v2_s003",
+    "v2_s004",
+    "v2_s006",
+    "v2_s007",
+    "v2_s008",
+    "v2_s011",
+    "v2_s009",
+    "v2_s012",
+    "v2_s013",
+    "v2_s016",
+    "v2_s017",
+    "v2_s024",
+    "v2_p003",
+    "v2_p004",
+    "dom_analysis_08"
+  ],
+  "lost": [
+    "v2_g004"
+  ],
+  "unchanged_ranked_ids": 45,
+  "unpassed": {
+    "v2_s018": "rerank",
+    "v2_g008": "ambiguous",
+    "v2_g004": "partial",
+    "v2_g009": "ambiguous",
+    "v2_g012": "ambiguous",
+    "v2_g013": "ambiguous",
+    "v2_g014": "ambiguous"
+  },
+  "strict_score_rule": "Original evaluate and score_response; no rescoring of ambiguous or partial as answered",
+  "per_scope_growth_counted_as_strict": 0,
+  "source_bindings": {
+    "citation_links_total": 68,
+    "citation_links_supported": 62,
+    "citation_bindings_total": 71,
+    "citation_bindings_supported": 70
+  }
+}

@@ -1,0 +1,116 @@
+.manager section,
+.source section {
+  width: min(680px, 94vw);
+  max-height: 86dvh;
+  overflow: auto;
+  overflow-wrap: anywhere;
+}
+.manager .line button,
+.source .line button {
+  margin-left: auto;
+}
+.manager .line h3 {
+  margin: 8px 0;
+}
+.manager .line {
+  margin-bottom: 16px;
+}
+.modal section .drop {
+  width: 100%;
+  padding: 26px 5px;
+  flex-direction: column;
+  border: 1px dashed #bbb;
+  margin-bottom: 20px;
+  background: #fafafa;
+}
+.manager input[type="search"] {
+  width: 100%;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 10px 13px;
+  font: inherit;
+  margin-bottom: 15px;
+}
+.manager small,
+.source small {
+  color: #777;
+  font-size: 12px;
+  display: block;
+}
+.modal .record {
+  border-radius: 0;
+  text-align: left;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 15px 0;
+  border-top: 1px solid #eee;
+  width: 100%;
+  font-size: 14px;
+}
+.record > div {
+  flex: 1;
+  min-width: 0;
+}
+.record p {
+  margin: 0;
+}
+.record button,
+.modal a {
+  white-space: nowrap;
+  font-size: 13px;
+  color: #222;
+}
+.source {
+  z-index: 12;
+}
+.source section {
+  width: min(1150px, 96vw);
+  max-height: 96dvh;
+}
+.sourcebody {
+  display: grid;
+  grid-template-columns: 32% 1fr;
+  gap: 18px;
+  margin-top: 15px;
+}
+.sourcebody > div {
+  overflow: auto;
+  max-height: 75vh;
+}
+.sourcebody .pdfpage {
+  background: #eee;
+  padding: 8px;
+  min-height: 40vh;
+}
+.sourcebody .pdfpage canvas {
+  background: white;
+}
+.sourcebody button {
+  display: block;
+  text-align: left;
+  white-space: pre-wrap;
+  line-height: 1.8;
+  max-width: 100%;
+}
+.sourcebody .highlight {
+  background: #eee;
+  border-left: 3px solid #222;
+}
+@media (max-width: 760px) {
+  .sourcebody {
+    display: block;
+  }
+  .sourcebody .pdfpage {
+    margin-top: 18px;
+  }
+  .modal section {
+    padding: 16px;
+  }
+  .record button {
+    padding: 4px;
+  }
+  .sourcebody > div {
+    max-height: 68vh;
+  }
+}

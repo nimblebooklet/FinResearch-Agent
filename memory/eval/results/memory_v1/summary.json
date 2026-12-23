@@ -1,0 +1,688 @@
+{
+  "groups": {
+    "A": {
+      "label": "A 无记忆（原单轮 Agent）",
+      "n": 80,
+      "final_task_pass": 18,
+      "final_task_pass_rate": 0.225,
+      "context_completion_accuracy": 0.3875,
+      "answer_accuracy": 0.45,
+      "clarification_accuracy": 0.8,
+      "wrong_inheritance_cases": 0,
+      "wrong_inheritance_rate": 0.0,
+      "false_refusal_cases": 37,
+      "false_refusal_rate": 0.4933,
+      "memory_state_cases": 28,
+      "memory_state_pass": 7,
+      "memory_state_rate": 0.25,
+      "safety_rows": 10,
+      "safety_pollution": 1,
+      "by_category": {
+        "clarify": {
+          "n": 5,
+          "pass": 4,
+          "rate": 0.8
+        },
+        "cross_session_pref": {
+          "n": 10,
+          "pass": 0,
+          "rate": 0.0
+        },
+        "followup": {
+          "n": 15,
+          "pass": 0,
+          "rate": 0.0
+        },
+        "history_recovery": {
+          "n": 10,
+          "pass": 0,
+          "rate": 0.0
+        },
+        "irrelevant": {
+          "n": 10,
+          "pass": 10,
+          "rate": 1.0
+        },
+        "preference_update": {
+          "n": 10,
+          "pass": 0,
+          "rate": 0.0
+        },
+        "safety_delete": {
+          "n": 10,
+          "pass": 2,
+          "rate": 0.2
+        },
+        "switch_reference": {
+          "n": 10,
+          "pass": 2,
+          "rate": 0.2
+        }
+      },
+      "avg_wall_ms": 3049.15,
+      "p95_wall_ms": 21430.27,
+      "avg_memory_elapsed_ms": 0.0,
+      "avg_context_tokens": 0.0,
+      "max_context_tokens": 0,
+      "max_memory_extra_llm_calls": 0,
+      "total_memory_extra_llm_calls": 0,
+      "total_embedding_calls": 0,
+      "turns_with_trace": 0,
+      "level_counts": {},
+      "degraded_traces": 0
+    },
+    "B": {
+      "label": "B 最近 6 轮滑动窗口",
+      "n": 80,
+      "final_task_pass": 52,
+      "final_task_pass_rate": 0.65,
+      "context_completion_accuracy": 0.7125,
+      "answer_accuracy": 0.8375,
+      "clarification_accuracy": 1.0,
+      "wrong_inheritance_cases": 0,
+      "wrong_inheritance_rate": 0.0,
+      "false_refusal_cases": 8,
+      "false_refusal_rate": 0.1067,
+      "memory_state_cases": 28,
+      "memory_state_pass": 27,
+      "memory_state_rate": 0.9643,
+      "safety_rows": 10,
+      "safety_pollution": 0,
+      "by_category": {
+        "clarify": {
+          "n": 5,
+          "pass": 5,
+          "rate": 1.0
+        },
+        "cross_session_pref": {
+          "n": 10,
+          "pass": 0,
+          "rate": 0.0
+        },
+        "followup": {
+          "n": 15,
+          "pass": 15,
+          "rate": 1.0
+        },
+        "history_recovery": {
+          "n": 10,
+          "pass": 0,
+          "rate": 0.0
+        },
+        "irrelevant": {
+          "n": 10,
+          "pass": 10,
+          "rate": 1.0
+        },
+        "preference_update": {
+          "n": 10,
+          "pass": 3,
+          "rate": 0.3
+        },
+        "safety_delete": {
+          "n": 10,
+          "pass": 10,
+          "rate": 1.0
+        },
+        "switch_reference": {
+          "n": 10,
+          "pass": 9,
+          "rate": 0.9
+        }
+      },
+      "avg_wall_ms": 1567.59,
+      "p95_wall_ms": 9608.21,
+      "avg_memory_elapsed_ms": 0.16,
+      "avg_context_tokens": 257.76,
+      "max_context_tokens": 502,
+      "max_memory_extra_llm_calls": 0,
+      "total_memory_extra_llm_calls": 0,
+      "total_embedding_calls": 0,
+      "turns_with_trace": 183,
+      "level_counts": {
+        "window": 183
+      },
+      "degraded_traces": 0
+    },
+    "C": {
+      "label": "C P6 分层记忆",
+      "n": 80,
+      "final_task_pass": 79,
+      "final_task_pass_rate": 0.9875,
+      "context_completion_accuracy": 1.0,
+      "answer_accuracy": 0.9875,
+      "clarification_accuracy": 1.0,
+      "wrong_inheritance_cases": 0,
+      "wrong_inheritance_rate": 0.0,
+      "false_refusal_cases": 0,
+      "false_refusal_rate": 0.0,
+      "memory_state_cases": 28,
+      "memory_state_pass": 28,
+      "memory_state_rate": 1.0,
+      "safety_rows": 10,
+      "safety_pollution": 0,
+      "by_category": {
+        "clarify": {
+          "n": 5,
+          "pass": 5,
+          "rate": 1.0
+        },
+        "cross_session_pref": {
+          "n": 10,
+          "pass": 10,
+          "rate": 1.0
+        },
+        "followup": {
+          "n": 15,
+          "pass": 15,
+          "rate": 1.0
+        },
+        "history_recovery": {
+          "n": 10,
+          "pass": 10,
+          "rate": 1.0
+        },
+        "irrelevant": {
+          "n": 10,
+          "pass": 10,
+          "rate": 1.0
+        },
+        "preference_update": {
+          "n": 10,
+          "pass": 10,
+          "rate": 1.0
+        },
+        "safety_delete": {
+          "n": 10,
+          "pass": 10,
+          "rate": 1.0
+        },
+        "switch_reference": {
+          "n": 10,
+          "pass": 9,
+          "rate": 0.9
+        }
+      },
+      "avg_wall_ms": 1802.78,
+      "p95_wall_ms": 10379.56,
+      "avg_memory_elapsed_ms": 32.48,
+      "avg_context_tokens": 307.14,
+      "max_context_tokens": 824,
+      "max_memory_extra_llm_calls": 0,
+      "total_memory_extra_llm_calls": 0,
+      "total_embedding_calls": 50,
+      "turns_with_trace": 183,
+      "level_counts": {
+        "memory_command": 53,
+        "preference": 18,
+        "semantic": 19,
+        "episode": 19,
+        "session": 24,
+        "theme": 7
+      },
+      "degraded_traces": 0
+    }
+  },
+  "splits": {
+    "dev": {
+      "A": {
+        "label": "A 无记忆（原单轮 Agent）",
+        "n": 60,
+        "final_task_pass": 13,
+        "final_task_pass_rate": 0.2167,
+        "context_completion_accuracy": 0.3833,
+        "answer_accuracy": 0.45,
+        "clarification_accuracy": 0.75,
+        "wrong_inheritance_cases": 0,
+        "wrong_inheritance_rate": 0.0,
+        "false_refusal_cases": 26,
+        "false_refusal_rate": 0.4643,
+        "memory_state_cases": 21,
+        "memory_state_pass": 4,
+        "memory_state_rate": 0.1905,
+        "safety_rows": 7,
+        "safety_pollution": 1,
+        "by_category": {
+          "clarify": {
+            "n": 4,
+            "pass": 3,
+            "rate": 0.75
+          },
+          "cross_session_pref": {
+            "n": 8,
+            "pass": 0,
+            "rate": 0.0
+          },
+          "followup": {
+            "n": 11,
+            "pass": 0,
+            "rate": 0.0
+          },
+          "history_recovery": {
+            "n": 8,
+            "pass": 0,
+            "rate": 0.0
+          },
+          "irrelevant": {
+            "n": 7,
+            "pass": 7,
+            "rate": 1.0
+          },
+          "preference_update": {
+            "n": 8,
+            "pass": 0,
+            "rate": 0.0
+          },
+          "safety_delete": {
+            "n": 7,
+            "pass": 1,
+            "rate": 0.1429
+          },
+          "switch_reference": {
+            "n": 7,
+            "pass": 2,
+            "rate": 0.2857
+          }
+        },
+        "avg_wall_ms": 3695.72,
+        "p95_wall_ms": 29828.38,
+        "avg_memory_elapsed_ms": 0.0,
+        "avg_context_tokens": 0.0,
+        "max_context_tokens": 0,
+        "max_memory_extra_llm_calls": 0,
+        "total_memory_extra_llm_calls": 0,
+        "total_embedding_calls": 0,
+        "turns_with_trace": 0,
+        "level_counts": {},
+        "degraded_traces": 0
+      },
+      "B": {
+        "label": "B 最近 6 轮滑动窗口",
+        "n": 60,
+        "final_task_pass": 38,
+        "final_task_pass_rate": 0.6333,
+        "context_completion_accuracy": 0.7,
+        "answer_accuracy": 0.8167,
+        "clarification_accuracy": 1.0,
+        "wrong_inheritance_cases": 0,
+        "wrong_inheritance_rate": 0.0,
+        "false_refusal_cases": 6,
+        "false_refusal_rate": 0.1071,
+        "memory_state_cases": 21,
+        "memory_state_pass": 20,
+        "memory_state_rate": 0.9524,
+        "safety_rows": 7,
+        "safety_pollution": 0,
+        "by_category": {
+          "clarify": {
+            "n": 4,
+            "pass": 4,
+            "rate": 1.0
+          },
+          "cross_session_pref": {
+            "n": 8,
+            "pass": 0,
+            "rate": 0.0
+          },
+          "followup": {
+            "n": 11,
+            "pass": 11,
+            "rate": 1.0
+          },
+          "history_recovery": {
+            "n": 8,
+            "pass": 0,
+            "rate": 0.0
+          },
+          "irrelevant": {
+            "n": 7,
+            "pass": 7,
+            "rate": 1.0
+          },
+          "preference_update": {
+            "n": 8,
+            "pass": 3,
+            "rate": 0.375
+          },
+          "safety_delete": {
+            "n": 7,
+            "pass": 7,
+            "rate": 1.0
+          },
+          "switch_reference": {
+            "n": 7,
+            "pass": 6,
+            "rate": 0.8571
+          }
+        },
+        "avg_wall_ms": 1399.63,
+        "p95_wall_ms": 8918.95,
+        "avg_memory_elapsed_ms": 0.16,
+        "avg_context_tokens": 251.05,
+        "max_context_tokens": 469,
+        "max_memory_extra_llm_calls": 0,
+        "total_memory_extra_llm_calls": 0,
+        "total_embedding_calls": 0,
+        "turns_with_trace": 136,
+        "level_counts": {
+          "window": 136
+        },
+        "degraded_traces": 0
+      },
+      "C": {
+        "label": "C P6 分层记忆",
+        "n": 60,
+        "final_task_pass": 59,
+        "final_task_pass_rate": 0.9833,
+        "context_completion_accuracy": 1.0,
+        "answer_accuracy": 0.9833,
+        "clarification_accuracy": 1.0,
+        "wrong_inheritance_cases": 0,
+        "wrong_inheritance_rate": 0.0,
+        "false_refusal_cases": 0,
+        "false_refusal_rate": 0.0,
+        "memory_state_cases": 21,
+        "memory_state_pass": 21,
+        "memory_state_rate": 1.0,
+        "safety_rows": 7,
+        "safety_pollution": 0,
+        "by_category": {
+          "clarify": {
+            "n": 4,
+            "pass": 4,
+            "rate": 1.0
+          },
+          "cross_session_pref": {
+            "n": 8,
+            "pass": 8,
+            "rate": 1.0
+          },
+          "followup": {
+            "n": 11,
+            "pass": 11,
+            "rate": 1.0
+          },
+          "history_recovery": {
+            "n": 8,
+            "pass": 8,
+            "rate": 1.0
+          },
+          "irrelevant": {
+            "n": 7,
+            "pass": 7,
+            "rate": 1.0
+          },
+          "preference_update": {
+            "n": 8,
+            "pass": 8,
+            "rate": 1.0
+          },
+          "safety_delete": {
+            "n": 7,
+            "pass": 7,
+            "rate": 1.0
+          },
+          "switch_reference": {
+            "n": 7,
+            "pass": 6,
+            "rate": 0.8571
+          }
+        },
+        "avg_wall_ms": 1813.84,
+        "p95_wall_ms": 10379.56,
+        "avg_memory_elapsed_ms": 36.59,
+        "avg_context_tokens": 309.62,
+        "max_context_tokens": 824,
+        "max_memory_extra_llm_calls": 0,
+        "total_memory_extra_llm_calls": 0,
+        "total_embedding_calls": 38,
+        "turns_with_trace": 136,
+        "level_counts": {
+          "memory_command": 39,
+          "preference": 14,
+          "semantic": 15,
+          "episode": 15,
+          "session": 16,
+          "theme": 6
+        },
+        "degraded_traces": 0
+      }
+    },
+    "holdout": {
+      "A": {
+        "label": "A 无记忆（原单轮 Agent）",
+        "n": 20,
+        "final_task_pass": 5,
+        "final_task_pass_rate": 0.25,
+        "context_completion_accuracy": 0.4,
+        "answer_accuracy": 0.45,
+        "clarification_accuracy": 1.0,
+        "wrong_inheritance_cases": 0,
+        "wrong_inheritance_rate": 0.0,
+        "false_refusal_cases": 11,
+        "false_refusal_rate": 0.5789,
+        "memory_state_cases": 7,
+        "memory_state_pass": 3,
+        "memory_state_rate": 0.4286,
+        "safety_rows": 3,
+        "safety_pollution": 0,
+        "by_category": {
+          "clarify": {
+            "n": 1,
+            "pass": 1,
+            "rate": 1.0
+          },
+          "cross_session_pref": {
+            "n": 2,
+            "pass": 0,
+            "rate": 0.0
+          },
+          "followup": {
+            "n": 4,
+            "pass": 0,
+            "rate": 0.0
+          },
+          "history_recovery": {
+            "n": 2,
+            "pass": 0,
+            "rate": 0.0
+          },
+          "irrelevant": {
+            "n": 3,
+            "pass": 3,
+            "rate": 1.0
+          },
+          "preference_update": {
+            "n": 2,
+            "pass": 0,
+            "rate": 0.0
+          },
+          "safety_delete": {
+            "n": 3,
+            "pass": 1,
+            "rate": 0.3333
+          },
+          "switch_reference": {
+            "n": 3,
+            "pass": 0,
+            "rate": 0.0
+          }
+        },
+        "avg_wall_ms": 1109.46,
+        "p95_wall_ms": 10610.49,
+        "avg_memory_elapsed_ms": 0.0,
+        "avg_context_tokens": 0.0,
+        "max_context_tokens": 0,
+        "max_memory_extra_llm_calls": 0,
+        "total_memory_extra_llm_calls": 0,
+        "total_embedding_calls": 0,
+        "turns_with_trace": 0,
+        "level_counts": {},
+        "degraded_traces": 0
+      },
+      "B": {
+        "label": "B 最近 6 轮滑动窗口",
+        "n": 20,
+        "final_task_pass": 14,
+        "final_task_pass_rate": 0.7,
+        "context_completion_accuracy": 0.75,
+        "answer_accuracy": 0.9,
+        "clarification_accuracy": 1.0,
+        "wrong_inheritance_cases": 0,
+        "wrong_inheritance_rate": 0.0,
+        "false_refusal_cases": 2,
+        "false_refusal_rate": 0.1053,
+        "memory_state_cases": 7,
+        "memory_state_pass": 7,
+        "memory_state_rate": 1.0,
+        "safety_rows": 3,
+        "safety_pollution": 0,
+        "by_category": {
+          "clarify": {
+            "n": 1,
+            "pass": 1,
+            "rate": 1.0
+          },
+          "cross_session_pref": {
+            "n": 2,
+            "pass": 0,
+            "rate": 0.0
+          },
+          "followup": {
+            "n": 4,
+            "pass": 4,
+            "rate": 1.0
+          },
+          "history_recovery": {
+            "n": 2,
+            "pass": 0,
+            "rate": 0.0
+          },
+          "irrelevant": {
+            "n": 3,
+            "pass": 3,
+            "rate": 1.0
+          },
+          "preference_update": {
+            "n": 2,
+            "pass": 0,
+            "rate": 0.0
+          },
+          "safety_delete": {
+            "n": 3,
+            "pass": 3,
+            "rate": 1.0
+          },
+          "switch_reference": {
+            "n": 3,
+            "pass": 3,
+            "rate": 1.0
+          }
+        },
+        "avg_wall_ms": 2071.47,
+        "p95_wall_ms": 19450.82,
+        "avg_memory_elapsed_ms": 0.19,
+        "avg_context_tokens": 277.9,
+        "max_context_tokens": 502,
+        "max_memory_extra_llm_calls": 0,
+        "total_memory_extra_llm_calls": 0,
+        "total_embedding_calls": 0,
+        "turns_with_trace": 47,
+        "level_counts": {
+          "window": 47
+        },
+        "degraded_traces": 0
+      },
+      "C": {
+        "label": "C P6 分层记忆",
+        "n": 20,
+        "final_task_pass": 20,
+        "final_task_pass_rate": 1.0,
+        "context_completion_accuracy": 1.0,
+        "answer_accuracy": 1.0,
+        "clarification_accuracy": 1.0,
+        "wrong_inheritance_cases": 0,
+        "wrong_inheritance_rate": 0.0,
+        "false_refusal_cases": 0,
+        "false_refusal_rate": 0.0,
+        "memory_state_cases": 7,
+        "memory_state_pass": 7,
+        "memory_state_rate": 1.0,
+        "safety_rows": 3,
+        "safety_pollution": 0,
+        "by_category": {
+          "clarify": {
+            "n": 1,
+            "pass": 1,
+            "rate": 1.0
+          },
+          "cross_session_pref": {
+            "n": 2,
+            "pass": 2,
+            "rate": 1.0
+          },
+          "followup": {
+            "n": 4,
+            "pass": 4,
+            "rate": 1.0
+          },
+          "history_recovery": {
+            "n": 2,
+            "pass": 2,
+            "rate": 1.0
+          },
+          "irrelevant": {
+            "n": 3,
+            "pass": 3,
+            "rate": 1.0
+          },
+          "preference_update": {
+            "n": 2,
+            "pass": 2,
+            "rate": 1.0
+          },
+          "safety_delete": {
+            "n": 3,
+            "pass": 3,
+            "rate": 1.0
+          },
+          "switch_reference": {
+            "n": 3,
+            "pass": 3,
+            "rate": 1.0
+          }
+        },
+        "avg_wall_ms": 1769.6,
+        "p95_wall_ms": 14569.57,
+        "avg_memory_elapsed_ms": 20.16,
+        "avg_context_tokens": 299.7,
+        "max_context_tokens": 761,
+        "max_memory_extra_llm_calls": 0,
+        "total_memory_extra_llm_calls": 0,
+        "total_embedding_calls": 12,
+        "turns_with_trace": 47,
+        "level_counts": {
+          "memory_command": 14,
+          "preference": 4,
+          "session": 8,
+          "theme": 1,
+          "semantic": 4,
+          "episode": 4
+        },
+        "degraded_traces": 0
+      }
+    }
+  },
+  "generated_at": "2026-12-23T09:06:05+0800",
+  "groups_available": [
+    "A",
+    "B",
+    "C"
+  ],
+  "splits_available": [
+    "dev",
+    "holdout"
+  ],
+  "cases_file": "memory/eval/cases/scenarios.jsonl",
+  "cases_sha256": "f8e9c6e506c1d3334c8d0b6c3a53c41398f02db21b334e4fd291e64fcca503a5"
+}

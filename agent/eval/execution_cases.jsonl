@@ -1,0 +1,12 @@
+{"id":1,"group":"维度","query":"综合分析贵州茅台2024年的盈利能力、偿债能力和现金流","benchmark":true}
+{"id":2,"group":"维度","query":"研究中芯国际2019年的营运能力、财务结构和经营风险","benchmark":true}
+{"id":3,"group":"维度","query":"从盈利能力、经营风险和经营战略三个方面分析茅台2024年经营情况","benchmark":true}
+{"id":4,"group":"趋势","query":"比较贵州茅台2023年和2024年的经营现金流量变化","benchmark":false}
+{"id":5,"group":"趋势","query":"研究中芯国际2018和2019年的存货周转率和存货余额","benchmark":false}
+{"id":6,"group":"比较","query":"比较贵州茅台与中芯国际在各自报告期的盈利能力，分别列示，不混算","benchmark":false}
+{"id":7,"group":"比较","query":"横向对比贵州茅台和中芯国际的经营风险及应对措施","benchmark":false}
+{"id":8,"group":"归因","query":"分析贵州茅台2024年经营活动现金流量净额变动原因","benchmark":false}
+{"id":9,"group":"归因","query":"分析贵州茅台2024年合并营业收入增长率及变动原因","benchmark":false}
+{"id":10,"group":"口径","query":"分别分析贵州茅台2024年母公司和合并口径的净利润，独立列示","benchmark":false}
+{"id":11,"group":"缺口","query":"比较贵州茅台和五粮液的经营风险","benchmark":false}
+{"id":12,"group":"缺口","query":"研究五粮液2024年盈利能力","benchmark":false}

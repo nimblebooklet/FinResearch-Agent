@@ -1,0 +1,15 @@
+{
+  "sha256": "f71a6d08f4ec8938a83b00d888806f0fc0a45b7322da3d3354a8e896db2ff86f",
+  "count": 20,
+  "purpose": "P6 独立复核后的全新独立验收；整段 turns+expected 签名与 dev/原 holdout 不重复（单轮措辞有复用）；未用于调参",
+  "categories": {
+    "clarify": 1,
+    "cross_session_pref": 2,
+    "followup": 4,
+    "history_recovery": 2,
+    "irrelevant": 2,
+    "preference_update": 3,
+    "safety_delete": 2,
+    "switch_reference": 4
+  }
+}

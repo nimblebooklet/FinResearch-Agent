@@ -1,0 +1,34 @@
+{
+  "scenarios_sha256": "f8e9c6e506c1d3334c8d0b6c3a53c41398f02db21b334e4fd291e64fcca503a5",
+  "count": 80,
+  "dev": 60,
+  "holdout": 20,
+  "categories": {
+    "clarify": 5,
+    "cross_session_pref": 10,
+    "followup": 15,
+    "history_recovery": 10,
+    "irrelevant": 10,
+    "preference_update": 10,
+    "safety_delete": 10,
+    "switch_reference": 10
+  },
+  "split_categories": {
+    "dev:clarify": 4,
+    "dev:cross_session_pref": 8,
+    "dev:followup": 11,
+    "dev:history_recovery": 8,
+    "dev:irrelevant": 7,
+    "dev:preference_update": 8,
+    "dev:safety_delete": 7,
+    "dev:switch_reference": 7,
+    "holdout:clarify": 1,
+    "holdout:cross_session_pref": 2,
+    "holdout:followup": 4,
+    "holdout:history_recovery": 2,
+    "holdout:irrelevant": 3,
+    "holdout:preference_update": 2,
+    "holdout:safety_delete": 3,
+    "holdout:switch_reference": 3
+  }
+}

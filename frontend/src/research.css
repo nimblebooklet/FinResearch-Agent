@@ -1,0 +1,140 @@
+.divider {
+  position: absolute;
+  inset: 0 auto 0 -4px;
+  width: 8px;
+  cursor: col-resize;
+  touch-action: none;
+  z-index: 3;
+}
+.divider:hover,
+.divider:active {
+  background: #00000012;
+}
+.research {
+  position: relative;
+  width: var(--split);
+  flex: none;
+  border-left: 1px solid #e4e4e4;
+  background: white;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+.rbar {
+  height: 67px;
+  padding: 0 22px;
+  border-bottom: 1px solid #eee;
+  font-weight: 550;
+  flex: none;
+}
+.rbar button {
+  font-weight: 400;
+  font-size: 13px;
+}
+.paper.answer {
+  overflow: auto;
+  margin: 0;
+  padding: 28px 6% 80px;
+  line-height: 1.85;
+}
+.meta,
+.gap,
+.timeline small {
+  font-size: 13px;
+  color: #666;
+}
+.gap {
+  padding: 8px 12px;
+  border-left: 2px solid #555;
+  background: #fafafa;
+}
+.chart {
+  border: 1px solid #eee;
+  border-radius: 15px;
+  padding: 10px;
+  margin: 16px 0;
+}
+.chart button {
+  font-size: 12px;
+  width: 100%;
+  text-align: left;
+}
+.chart span {
+  width: 32%;
+}
+.chart i {
+  flex: 1;
+}
+.chart em {
+  display: block;
+  height: 8px;
+  border-radius: 2px;
+}
+.chart b {
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+}
+.ref {
+  display: inline-flex;
+  font-size: 12px;
+  background: #eee;
+  padding: 2px 6px;
+  margin: 2px;
+  vertical-align: middle;
+  border-radius: 5px;
+}
+.timeline {
+  padding: 14px 0;
+  font-size: 14px;
+}
+.timeline > small {
+  float: right;
+}
+.timeline summary {
+  display: flex;
+  justify-content: space-between;
+  gap: 6px;
+}
+.timeline summary span {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.timeline small {
+  white-space: nowrap;
+}
+.timeline details {
+  background: #fafafa;
+}
+@media (max-width: 1080px) {
+  .divider {
+    display: none;
+  }
+  .research {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    z-index: 8;
+  }
+}
+@media print {
+  .shell:has(.research) :is(main, aside, .rbar, .divider) {
+    display: none;
+  }
+  .shell,
+  .research,
+  .paper.answer {
+    display: block;
+    height: auto;
+    width: 100%;
+    overflow: visible;
+    border: 0;
+  }
+  .paper.answer table {
+    white-space: normal;
+    font-size: 11px;
+  }
+  .paper.answer td {
+    white-space: normal;
+  }
+}

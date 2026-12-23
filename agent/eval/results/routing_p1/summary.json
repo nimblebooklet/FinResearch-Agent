@@ -1,0 +1,16 @@
+{
+  "total": 60,
+  "correct": 60,
+  "accuracy": 1.0,
+  "deep_recall": 1.0,
+  "reports_correct": 5,
+  "simple_to_deep": 0.0,
+  "invalid": 0,
+  "rule_hits": 54,
+  "fallback": 0,
+  "calls": 6,
+  "max_calls": 1,
+  "api_mean_ms": 5991.1,
+  "known_tokens": 2207,
+  "unknown_usage": 0
+}

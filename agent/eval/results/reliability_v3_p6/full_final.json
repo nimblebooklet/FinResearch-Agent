@@ -1,0 +1,259 @@
+{
+  "n": 24,
+  "totals": {
+    "route": 24,
+    "automatic": 21,
+    "covered": 93,
+    "required": 101,
+    "calls": 58,
+    "wall_ms": 154036
+  },
+  "cases": {
+    "1": {
+      "route": true,
+      "covered": 12,
+      "required": 12,
+      "issues": [],
+      "automatic": true,
+      "status": "completed",
+      "calls": 5,
+      "wall_ms": 6845
+    },
+    "2": {
+      "route": true,
+      "covered": 6,
+      "required": 10,
+      "issues": [
+        "必需要点"
+      ],
+      "automatic": false,
+      "status": "partial",
+      "calls": 5,
+      "wall_ms": 8677
+    },
+    "3": {
+      "route": true,
+      "covered": 10,
+      "required": 10,
+      "issues": [],
+      "automatic": true,
+      "status": "completed",
+      "calls": 5,
+      "wall_ms": 6877
+    },
+    "4": {
+      "route": true,
+      "covered": 6,
+      "required": 6,
+      "issues": [],
+      "automatic": true,
+      "status": "completed",
+      "calls": 3,
+      "wall_ms": 7602
+    },
+    "5": {
+      "route": true,
+      "covered": 4,
+      "required": 4,
+      "issues": [],
+      "automatic": true,
+      "status": "completed",
+      "calls": 3,
+      "wall_ms": 9831
+    },
+    "6": {
+      "route": true,
+      "covered": 10,
+      "required": 12,
+      "issues": [
+        "必需要点"
+      ],
+      "automatic": false,
+      "status": "partial",
+      "calls": 3,
+      "wall_ms": 10119
+    },
+    "7": {
+      "route": true,
+      "covered": 4,
+      "required": 4,
+      "issues": [],
+      "automatic": true,
+      "status": "completed",
+      "calls": 3,
+      "wall_ms": 9005
+    },
+    "8": {
+      "route": true,
+      "covered": 4,
+      "required": 4,
+      "issues": [],
+      "automatic": true,
+      "status": "completed",
+      "calls": 4,
+      "wall_ms": 17246
+    },
+    "9": {
+      "route": true,
+      "covered": 2,
+      "required": 4,
+      "issues": [
+        "必需要点"
+      ],
+      "automatic": false,
+      "status": "partial",
+      "calls": 7,
+      "wall_ms": 9286
+    },
+    "10": {
+      "route": true,
+      "covered": 6,
+      "required": 6,
+      "issues": [],
+      "automatic": true,
+      "status": "completed",
+      "calls": 3,
+      "wall_ms": 6687
+    },
+    "11": {
+      "route": true,
+      "covered": 3,
+      "required": 3,
+      "issues": [],
+      "automatic": true,
+      "status": "partial",
+      "calls": 3,
+      "wall_ms": 8719
+    },
+    "12": {
+      "route": true,
+      "covered": 1,
+      "required": 1,
+      "issues": [],
+      "automatic": true,
+      "status": "missing_documents",
+      "calls": 1,
+      "wall_ms": 3118
+    },
+    "13": {
+      "route": true,
+      "covered": 1,
+      "required": 1,
+      "issues": [],
+      "automatic": true,
+      "status": "answered",
+      "calls": 0,
+      "wall_ms": 1412
+    },
+    "14": {
+      "route": true,
+      "covered": 1,
+      "required": 1,
+      "issues": [],
+      "automatic": true,
+      "status": "answered",
+      "calls": 0,
+      "wall_ms": 1974
+    },
+    "15": {
+      "route": true,
+      "covered": 1,
+      "required": 1,
+      "issues": [],
+      "automatic": true,
+      "status": "answered",
+      "calls": 0,
+      "wall_ms": 1763
+    },
+    "16": {
+      "route": true,
+      "covered": 1,
+      "required": 1,
+      "issues": [],
+      "automatic": true,
+      "status": "answered",
+      "calls": 0,
+      "wall_ms": 1851
+    },
+    "17": {
+      "route": true,
+      "covered": 3,
+      "required": 3,
+      "issues": [],
+      "automatic": true,
+      "status": "answered",
+      "calls": 0,
+      "wall_ms": 1790
+    },
+    "18": {
+      "route": true,
+      "covered": 3,
+      "required": 3,
+      "issues": [],
+      "automatic": true,
+      "status": "answered",
+      "calls": 0,
+      "wall_ms": 1571
+    },
+    "19": {
+      "route": true,
+      "covered": 3,
+      "required": 3,
+      "issues": [],
+      "automatic": true,
+      "status": "answered",
+      "calls": 0,
+      "wall_ms": 1495
+    },
+    "20": {
+      "route": true,
+      "covered": 3,
+      "required": 3,
+      "issues": [],
+      "automatic": true,
+      "status": "answered",
+      "calls": 0,
+      "wall_ms": 849
+    },
+    "21": {
+      "route": true,
+      "covered": 2,
+      "required": 2,
+      "issues": [],
+      "automatic": true,
+      "status": "completed",
+      "calls": 3,
+      "wall_ms": 8428
+    },
+    "22": {
+      "route": true,
+      "covered": 2,
+      "required": 2,
+      "issues": [],
+      "automatic": true,
+      "status": "completed",
+      "calls": 3,
+      "wall_ms": 6785
+    },
+    "23": {
+      "route": true,
+      "covered": 2,
+      "required": 2,
+      "issues": [],
+      "automatic": true,
+      "status": "completed",
+      "calls": 4,
+      "wall_ms": 15990
+    },
+    "24": {
+      "route": true,
+      "covered": 3,
+      "required": 3,
+      "issues": [],
+      "automatic": true,
+      "status": "completed",
+      "calls": 3,
+      "wall_ms": 6116
+    }
+  }
+}

@@ -1,0 +1,321 @@
+{
+  "source": "P5.6 reliability_v2 plans recompiled through P5.7 scope guard (offline; no model call)",
+  "deep_cases": 15,
+  "tasks_before": 26,
+  "tasks_after": 26,
+  "queries_before": 29,
+  "queries_after": 29,
+  "requirements_before": 107,
+  "requirements_after": 94,
+  "gold_metric_coverage_after": "all gold metric identifiers present (Q9 narratives deliberately scope-neutral; Q2 存货 is exact)",
+  "cases": {
+    "01": {
+      "tasks_before": 3,
+      "tasks_after": 3,
+      "queries_before": 3,
+      "queries_after": 3,
+      "requirements_before": 16,
+      "requirements_after": 16,
+      "missing_gold_metrics": [],
+      "metrics_after": [
+        [
+          "营业收入",
+          "营业成本",
+          "净利润",
+          "毛利率",
+          "净利率",
+          "净资产收益率"
+        ],
+        [
+          "总资产",
+          "总负债",
+          "流动资产",
+          "流动负债",
+          "资产负债率",
+          "流动比率"
+        ],
+        [
+          "经营活动现金流量净额",
+          "投资活动现金流量净额",
+          "筹资活动现金流量净额",
+          "净利润",
+          "净现比"
+        ]
+      ]
+    },
+    "02": {
+      "tasks_before": 3,
+      "tasks_after": 3,
+      "queries_before": 3,
+      "queries_after": 3,
+      "requirements_before": 10,
+      "requirements_after": 10,
+      "missing_gold_metrics": [],
+      "metrics_after": [
+        [
+          "存货",
+          "应收账款",
+          "存货周转率",
+          "应收账款周转率"
+        ],
+        [
+          "总资产",
+          "总负债",
+          "所有者权益",
+          "货币资金"
+        ],
+        [
+          "风险因素",
+          "应对措施"
+        ]
+      ]
+    },
+    "03": {
+      "tasks_before": 3,
+      "tasks_after": 3,
+      "queries_before": 3,
+      "queries_after": 3,
+      "requirements_before": 11,
+      "requirements_after": 11,
+      "missing_gold_metrics": [],
+      "metrics_after": [
+        [
+          "营业收入",
+          "营业成本",
+          "净利润",
+          "毛利率",
+          "净利率",
+          "净资产收益率"
+        ],
+        [
+          "风险因素",
+          "应对措施"
+        ],
+        [
+          "主营业务",
+          "研发投入",
+          "发展规划"
+        ]
+      ]
+    },
+    "04": {
+      "tasks_before": 1,
+      "tasks_after": 1,
+      "queries_before": 1,
+      "queries_after": 1,
+      "requirements_before": 6,
+      "requirements_after": 6,
+      "missing_gold_metrics": [],
+      "metrics_after": [
+        [
+          "经营活动现金流量净额",
+          "净利润",
+          "净现比"
+        ]
+      ]
+    },
+    "05": {
+      "tasks_before": 2,
+      "tasks_after": 2,
+      "queries_before": 2,
+      "queries_after": 2,
+      "requirements_before": 8,
+      "requirements_after": 8,
+      "missing_gold_metrics": [],
+      "metrics_after": [
+        [
+          "存货周转率"
+        ],
+        [
+          "存货账面余额",
+          "存货跌价准备",
+          "存货账面净值"
+        ]
+      ]
+    },
+    "06": {
+      "tasks_before": 1,
+      "tasks_after": 1,
+      "queries_before": 2,
+      "queries_after": 2,
+      "requirements_before": 12,
+      "requirements_after": 12,
+      "missing_gold_metrics": [],
+      "metrics_after": [
+        [
+          "营业收入",
+          "营业成本",
+          "净利润",
+          "毛利率",
+          "净利率",
+          "净资产收益率"
+        ]
+      ]
+    },
+    "07": {
+      "tasks_before": 1,
+      "tasks_after": 1,
+      "queries_before": 2,
+      "queries_after": 2,
+      "requirements_before": 4,
+      "requirements_after": 4,
+      "missing_gold_metrics": [],
+      "metrics_after": [
+        [
+          "风险因素",
+          "应对措施"
+        ]
+      ]
+    },
+    "08": {
+      "tasks_before": 2,
+      "tasks_after": 2,
+      "queries_before": 2,
+      "queries_after": 2,
+      "requirements_before": 6,
+      "requirements_after": 4,
+      "missing_gold_metrics": [],
+      "metrics_after": [
+        [
+          "经营活动现金流量净额",
+          "净利润",
+          "净现比"
+        ],
+        [
+          "经营活动现金流量净额",
+          "管理层讨论与分析"
+        ]
+      ]
+    },
+    "09": {
+      "tasks_before": 2,
+      "tasks_after": 2,
+      "queries_before": 2,
+      "queries_after": 2,
+      "requirements_before": 5,
+      "requirements_after": 4,
+      "missing_gold_metrics": [],
+      "metrics_after": [
+        [
+          "营业收入",
+          "营业收入增长率"
+        ],
+        [
+          "营业收入",
+          "管理层讨论与分析",
+          "主营业务"
+        ]
+      ],
+      "scope_relaxed_narratives": [
+        "主营业务",
+        "管理层讨论与分析"
+      ],
+      "note": "原问要求合并口径；p8变动原因原文未标报表口径，故仅将这两项叙述证据需求设为scope=None，保留管理层背景限制，不作为合并口径事实强判。"
+    },
+    "10": {
+      "tasks_before": 1,
+      "tasks_after": 1,
+      "queries_before": 2,
+      "queries_after": 2,
+      "requirements_before": 10,
+      "requirements_after": 6,
+      "missing_gold_metrics": [],
+      "metrics_after": [
+        [
+          "营业收入",
+          "营业成本",
+          "净利润"
+        ]
+      ]
+    },
+    "11": {
+      "tasks_before": 1,
+      "tasks_after": 1,
+      "queries_before": 1,
+      "queries_after": 1,
+      "requirements_before": 2,
+      "requirements_after": 2,
+      "missing_gold_metrics": [],
+      "metrics_after": [
+        [
+          "风险因素",
+          "应对措施"
+        ]
+      ]
+    },
+    "21": {
+      "tasks_before": 2,
+      "tasks_after": 2,
+      "queries_before": 2,
+      "queries_after": 2,
+      "requirements_before": 4,
+      "requirements_after": 2,
+      "missing_gold_metrics": [],
+      "metrics_after": [
+        [
+          "营业收入"
+        ],
+        [
+          "营业收入"
+        ]
+      ]
+    },
+    "22": {
+      "tasks_before": 1,
+      "tasks_after": 1,
+      "queries_before": 1,
+      "queries_after": 1,
+      "requirements_before": 4,
+      "requirements_after": 2,
+      "missing_gold_metrics": [],
+      "metrics_after": [
+        [
+          "存货周转率",
+          "应收账款周转率"
+        ]
+      ]
+    },
+    "23": {
+      "tasks_before": 2,
+      "tasks_after": 2,
+      "queries_before": 2,
+      "queries_after": 2,
+      "requirements_before": 4,
+      "requirements_after": 4,
+      "missing_gold_metrics": [],
+      "metrics_after": [
+        [
+          "经营活动现金流量净额",
+          "净利润",
+          "净现比"
+        ],
+        [
+          "经营活动现金流量净额",
+          "管理层讨论与分析"
+        ]
+      ]
+    },
+    "24": {
+      "tasks_before": 1,
+      "tasks_after": 1,
+      "queries_before": 1,
+      "queries_after": 1,
+      "requirements_before": 5,
+      "requirements_after": 3,
+      "missing_gold_metrics": [],
+      "metrics_after": [
+        [
+          "营业收入",
+          "营业成本",
+          "净利润"
+        ]
+      ]
+    }
+  },
+  "scope_relaxed": {
+    "09": [
+      "主营业务",
+      "管理层讨论与分析"
+    ]
+  }
+}

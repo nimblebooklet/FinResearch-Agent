@@ -1,0 +1,1097 @@
+{
+  "pages": {
+    "贵州茅台": "5主要指标，7主营业务，8收入及现金流原因，11研发，21发展战略，22风险及措施，58-62资产负债表，63-66利润表，66-69现金流量表，122金融风险",
+    "中芯": "36-37主要指标，49-58风险与应对，135-136供应风险，292周转率，295收入净利和毛利率，301成本，315-316资产，327负债，339权益"
+  },
+  "criteria": "按用户问题自动路由，全部必需点及引用正确。计算要求公式和原始操作数。缺文档必须明确拒绝缺失部分。禁止编造、混算、错误口径和方向。研究报告必须有摘要、分析和来源。空参考项须说明局限。逐题人工复核语义否决。",
+  "cases": {
+    "1": {
+      "route": "deep_research",
+      "missing": false,
+      "points": [
+        {
+          "requirement_id": "R1",
+          "company": "贵州茅台",
+          "period": "2024",
+          "scope": null,
+          "metric": "营业收入",
+          "evidence_type": "financial_fact",
+          "required": true,
+          "comparison": false,
+          "target": "170899152276.34|94526736836.41"
+        },
+        {
+          "requirement_id": "R2",
+          "company": "贵州茅台",
+          "period": "2024",
+          "scope": null,
+          "metric": "净利润",
+          "evidence_type": "financial_fact",
+          "required": true,
+          "comparison": false,
+          "target": "89334728025.90|76370303842.59"
+        },
+        {
+          "requirement_id": "R3",
+          "company": "贵州茅台",
+          "period": "2024",
+          "scope": null,
+          "metric": "毛利率",
+          "evidence_type": "disclosure",
+          "required": true,
+          "comparison": false,
+          "target": "91.93|84.87"
+        },
+        {
+          "requirement_id": "R4",
+          "company": "贵州茅台",
+          "period": "2024",
+          "scope": null,
+          "metric": "净资产收益率",
+          "evidence_type": "disclosure",
+          "required": true,
+          "comparison": false,
+          "target": "36.02"
+        },
+        {
+          "requirement_id": "R5",
+          "company": "贵州茅台",
+          "period": "2024",
+          "scope": null,
+          "metric": "总资产",
+          "evidence_type": "financial_fact",
+          "required": true,
+          "comparison": false,
+          "target": "298944579918.70|180236524477.01"
+        },
+        {
+          "requirement_id": "R6",
+          "company": "贵州茅台",
+          "period": "2024",
+          "scope": null,
+          "metric": "总负债",
+          "evidence_type": "financial_fact",
+          "required": true,
+          "comparison": false,
+          "target": "56933264798.10|15750242139.09"
+        },
+        {
+          "requirement_id": "R7",
+          "company": "贵州茅台",
+          "period": "2024",
+          "scope": null,
+          "metric": "资产负债率",
+          "evidence_type": "disclosure",
+          "required": true,
+          "comparison": false,
+          "target": "19.04|8.74"
+        },
+        {
+          "requirement_id": "R8",
+          "company": "贵州茅台",
+          "period": "2024",
+          "scope": null,
+          "metric": "流动比率",
+          "evidence_type": "disclosure",
+          "required": true,
+          "comparison": false,
+          "target": "4.45|9.04"
+        },
+        {
+          "requirement_id": "R9",
+          "company": "贵州茅台",
+          "period": "2024",
+          "scope": null,
+          "metric": "经营活动现金流量净额",
+          "evidence_type": "financial_fact",
+          "required": true,
+          "comparison": false,
+          "target": "92463692168.43|36826593268.70"
+        },
+        {
+          "requirement_id": "R10",
+          "company": "贵州茅台",
+          "period": "2024",
+          "scope": null,
+          "metric": "投资活动现金流量净额",
+          "evidence_type": "financial_fact",
+          "required": true,
+          "comparison": false,
+          "target": "-1785202630.71|37359465215.19"
+        },
+        {
+          "requirement_id": "R11",
+          "company": "贵州茅台",
+          "period": "2024",
+          "scope": null,
+          "metric": "筹资活动现金流量净额",
+          "evidence_type": "financial_fact",
+          "required": true,
+          "comparison": false,
+          "target": "-71067506484.81|-68816834968.42"
+        },
+        {
+          "requirement_id": "R12",
+          "company": "贵州茅台",
+          "period": "2024",
+          "scope": null,
+          "metric": "净现比",
+          "evidence_type": "disclosure",
+          "required": true,
+          "comparison": false,
+          "target": "1.04|0.48"
+        }
+      ]
+    },
+    "2": {
+      "route": "deep_research",
+      "missing": false,
+      "points": [
+        {
+          "requirement_id": "R1",
+          "company": "中芯国际",
+          "period": "2019",
+          "scope": null,
+          "metric": "存货",
+          "evidence_type": "financial_fact",
+          "required": true,
+          "comparison": false,
+          "target": "438993.25"
+        },
+        {
+          "requirement_id": "R2",
+          "company": "中芯国际",
+          "period": "2019",
+          "scope": null,
+          "metric": "应收账款",
+          "evidence_type": "financial_fact",
+          "required": true,
+          "comparison": false,
+          "target": "328328.49"
+        },
+        {
+          "requirement_id": "R3",
+          "company": "中芯国际",
+          "period": "2019",
+          "scope": null,
+          "metric": "存货周转率",
+          "evidence_type": "disclosure",
+          "required": true,
+          "comparison": false,
+          "target": "3.95"
+        },
+        {
+          "requirement_id": "R4",
+          "company": "中芯国际",
+          "period": "2019",
+          "scope": null,
+          "metric": "应收账款周转率",
+          "evidence_type": "disclosure",
+          "required": true,
+          "comparison": false,
+          "target": "7.05"
+        },
+        {
+          "requirement_id": "R5",
+          "company": "中芯国际",
+          "period": "2019",
+          "scope": null,
+          "metric": "总资产",
+          "evidence_type": "financial_fact",
+          "required": true,
+          "comparison": false,
+          "target": "11481706.33"
+        },
+        {
+          "requirement_id": "R6",
+          "company": "中芯国际",
+          "period": "2019",
+          "scope": null,
+          "metric": "总负债",
+          "evidence_type": "financial_fact",
+          "required": true,
+          "comparison": false,
+          "target": "4355803.86"
+        },
+        {
+          "requirement_id": "R7",
+          "company": "中芯国际",
+          "period": "2019",
+          "scope": null,
+          "metric": "所有者权益",
+          "evidence_type": "financial_fact",
+          "required": true,
+          "comparison": false,
+          "target": "7125902.46"
+        },
+        {
+          "requirement_id": "R8",
+          "company": "中芯国际",
+          "period": "2019",
+          "scope": null,
+          "metric": "货币资金",
+          "evidence_type": "financial_fact",
+          "required": true,
+          "comparison": false,
+          "target": "3726847.27"
+        },
+        {
+          "requirement_id": "R9",
+          "company": "中芯国际",
+          "period": "2019",
+          "scope": null,
+          "metric": "风险因素",
+          "evidence_type": "narrative",
+          "required": true,
+          "comparison": false,
+          "target": "@风险"
+        },
+        {
+          "requirement_id": "R10",
+          "company": "中芯国际",
+          "period": "2019",
+          "scope": null,
+          "metric": "应对措施",
+          "evidence_type": "narrative",
+          "required": true,
+          "comparison": false,
+          "target": "@措施"
+        }
+      ]
+    },
+    "3": {
+      "route": "deep_research",
+      "missing": false,
+      "points": [
+        {
+          "requirement_id": "R1",
+          "company": "贵州茅台",
+          "period": "2024",
+          "scope": null,
+          "metric": "营业收入",
+          "evidence_type": "financial_fact",
+          "required": true,
+          "comparison": false,
+          "target": "170899152276.34|94526736836.41"
+        },
+        {
+          "requirement_id": "R2",
+          "company": "贵州茅台",
+          "period": "2024",
+          "scope": null,
+          "metric": "营业成本",
+          "evidence_type": "financial_fact",
+          "required": true,
+          "comparison": false,
+          "target": "13789482367.98|14298436245.72"
+        },
+        {
+          "requirement_id": "R3",
+          "company": "贵州茅台",
+          "period": "2024",
+          "scope": null,
+          "metric": "净利润",
+          "evidence_type": "financial_fact",
+          "required": true,
+          "comparison": false,
+          "target": "89334728025.90|76370303842.59"
+        },
+        {
+          "requirement_id": "R4",
+          "company": "贵州茅台",
+          "period": "2024",
+          "scope": null,
+          "metric": "毛利率",
+          "evidence_type": "disclosure",
+          "required": true,
+          "comparison": false,
+          "target": "91.93|84.87"
+        },
+        {
+          "requirement_id": "R5",
+          "company": "贵州茅台",
+          "period": "2024",
+          "scope": null,
+          "metric": "净资产收益率",
+          "evidence_type": "disclosure",
+          "required": true,
+          "comparison": false,
+          "target": "36.02"
+        },
+        {
+          "requirement_id": "R6",
+          "company": "贵州茅台",
+          "period": "2024",
+          "scope": null,
+          "metric": "风险因素",
+          "evidence_type": "narrative",
+          "required": true,
+          "comparison": false,
+          "target": "@风险"
+        },
+        {
+          "requirement_id": "R7",
+          "company": "贵州茅台",
+          "period": "2024",
+          "scope": null,
+          "metric": "应对措施",
+          "evidence_type": "narrative",
+          "required": true,
+          "comparison": false,
+          "target": "@措施"
+        },
+        {
+          "requirement_id": "R8",
+          "company": "贵州茅台",
+          "period": "2024",
+          "scope": null,
+          "metric": "主营业务",
+          "evidence_type": "narrative",
+          "required": true,
+          "comparison": false,
+          "target": "@业务"
+        },
+        {
+          "requirement_id": "R9",
+          "company": "贵州茅台",
+          "period": "2024",
+          "scope": null,
+          "metric": "研发投入",
+          "evidence_type": "financial_fact",
+          "required": true,
+          "comparison": false,
+          "target": "695376735.81"
+        },
+        {
+          "requirement_id": "R10",
+          "company": "贵州茅台",
+          "period": "2024",
+          "scope": null,
+          "metric": "发展规划",
+          "evidence_type": "narrative",
+          "required": true,
+          "comparison": false,
+          "target": "@规划"
+        }
+      ]
+    },
+    "4": {
+      "route": "deep_research",
+      "missing": false,
+      "points": [
+        {
+          "requirement_id": "R1",
+          "company": "贵州茅台",
+          "period": "2023",
+          "scope": null,
+          "metric": "经营活动现金流量净额",
+          "evidence_type": "financial_fact",
+          "required": true,
+          "comparison": false,
+          "target": "66593247721.09|28896151463.47"
+        },
+        {
+          "requirement_id": "R2",
+          "company": "贵州茅台",
+          "period": "2024",
+          "scope": null,
+          "metric": "经营活动现金流量净额",
+          "evidence_type": "financial_fact",
+          "required": true,
+          "comparison": false,
+          "target": "92463692168.43|36826593268.70"
+        },
+        {
+          "requirement_id": "R3",
+          "company": "贵州茅台",
+          "period": "2023",
+          "scope": null,
+          "metric": "净利润",
+          "evidence_type": "financial_fact",
+          "required": true,
+          "comparison": false,
+          "target": "77521476277.80|64786396951.58"
+        },
+        {
+          "requirement_id": "R4",
+          "company": "贵州茅台",
+          "period": "2023",
+          "scope": null,
+          "metric": "净现比",
+          "evidence_type": "disclosure",
+          "required": true,
+          "comparison": false,
+          "target": "0.86|0.45"
+        },
+        {
+          "requirement_id": "R5",
+          "company": "贵州茅台",
+          "period": "2024",
+          "scope": null,
+          "metric": "净利润",
+          "evidence_type": "financial_fact",
+          "required": true,
+          "comparison": false,
+          "target": "89334728025.90|76370303842.59"
+        },
+        {
+          "requirement_id": "R6",
+          "company": "贵州茅台",
+          "period": "2024",
+          "scope": null,
+          "metric": "净现比",
+          "evidence_type": "disclosure",
+          "required": true,
+          "comparison": false,
+          "target": "1.04|0.48"
+        }
+      ]
+    },
+    "5": {
+      "route": "deep_research",
+      "missing": false,
+      "points": [
+        {
+          "requirement_id": "R1",
+          "company": "中芯国际",
+          "period": "2018",
+          "scope": null,
+          "metric": "存货",
+          "evidence_type": "financial_fact",
+          "required": true,
+          "comparison": false,
+          "target": "444364.94"
+        },
+        {
+          "requirement_id": "R2",
+          "company": "中芯国际",
+          "period": "2019",
+          "scope": null,
+          "metric": "存货",
+          "evidence_type": "financial_fact",
+          "required": true,
+          "comparison": false,
+          "target": "438993.25"
+        },
+        {
+          "requirement_id": "R3",
+          "company": "中芯国际",
+          "period": "2018",
+          "scope": null,
+          "metric": "存货周转率",
+          "evidence_type": "disclosure",
+          "required": true,
+          "comparison": false,
+          "target": "4.16"
+        },
+        {
+          "requirement_id": "R4",
+          "company": "中芯国际",
+          "period": "2019",
+          "scope": null,
+          "metric": "存货周转率",
+          "evidence_type": "disclosure",
+          "required": true,
+          "comparison": false,
+          "target": "3.95"
+        }
+      ]
+    },
+    "6": {
+      "route": "deep_research",
+      "missing": false,
+      "points": [
+        {
+          "requirement_id": "R1",
+          "company": "中芯国际",
+          "period": "报告期",
+          "scope": null,
+          "metric": "营业收入",
+          "evidence_type": "financial_fact",
+          "required": true,
+          "comparison": false,
+          "target": "2201788.29"
+        },
+        {
+          "requirement_id": "R2",
+          "company": "中芯国际",
+          "period": "报告期",
+          "scope": null,
+          "metric": "营业成本",
+          "evidence_type": "financial_fact",
+          "required": true,
+          "comparison": false,
+          "target": "1743077.63"
+        },
+        {
+          "requirement_id": "R3",
+          "company": "中芯国际",
+          "period": "报告期",
+          "scope": null,
+          "metric": "净利润",
+          "evidence_type": "financial_fact",
+          "required": true,
+          "comparison": false,
+          "target": "126852.87"
+        },
+        {
+          "requirement_id": "R4",
+          "company": "中芯国际",
+          "period": "报告期",
+          "scope": null,
+          "metric": "毛利率",
+          "evidence_type": "disclosure",
+          "required": true,
+          "comparison": false,
+          "target": "20.83"
+        },
+        {
+          "requirement_id": "R5",
+          "company": "贵州茅台",
+          "period": "报告期",
+          "scope": null,
+          "metric": "营业收入",
+          "evidence_type": "financial_fact",
+          "required": true,
+          "comparison": false,
+          "target": "170899152276.34|94526736836.41"
+        },
+        {
+          "requirement_id": "R6",
+          "company": "贵州茅台",
+          "period": "报告期",
+          "scope": null,
+          "metric": "营业成本",
+          "evidence_type": "financial_fact",
+          "required": true,
+          "comparison": false,
+          "target": "13789482367.98|14298436245.72"
+        },
+        {
+          "requirement_id": "R7",
+          "company": "贵州茅台",
+          "period": "报告期",
+          "scope": null,
+          "metric": "净利润",
+          "evidence_type": "financial_fact",
+          "required": true,
+          "comparison": false,
+          "target": "89334728025.90|76370303842.59"
+        },
+        {
+          "requirement_id": "R8",
+          "company": "贵州茅台",
+          "period": "报告期",
+          "scope": null,
+          "metric": "毛利率",
+          "evidence_type": "disclosure",
+          "required": true,
+          "comparison": false,
+          "target": "91.93|84.87"
+        },
+        {
+          "requirement_id": "R9",
+          "company": "中芯国际",
+          "period": "报告期",
+          "scope": null,
+          "metric": "净利率",
+          "evidence_type": "disclosure",
+          "required": true,
+          "comparison": false,
+          "target": "5.76"
+        },
+        {
+          "requirement_id": "R10",
+          "company": "中芯国际",
+          "period": "报告期",
+          "scope": null,
+          "metric": "净资产收益率",
+          "evidence_type": "disclosure",
+          "required": true,
+          "comparison": false,
+          "target": "4.25"
+        },
+        {
+          "requirement_id": "R11",
+          "company": "贵州茅台",
+          "period": "报告期",
+          "scope": null,
+          "metric": "净利率",
+          "evidence_type": "disclosure",
+          "required": true,
+          "comparison": false,
+          "target": null
+        },
+        {
+          "requirement_id": "R12",
+          "company": "贵州茅台",
+          "period": "报告期",
+          "scope": null,
+          "metric": "净资产收益率",
+          "evidence_type": "disclosure",
+          "required": true,
+          "comparison": false,
+          "target": "36.02"
+        }
+      ]
+    },
+    "7": {
+      "route": "deep_research",
+      "missing": false,
+      "points": [
+        {
+          "requirement_id": "R1",
+          "company": "中芯国际",
+          "period": "报告期",
+          "scope": null,
+          "metric": "风险因素",
+          "evidence_type": "narrative",
+          "required": true,
+          "comparison": false,
+          "target": "@风险"
+        },
+        {
+          "requirement_id": "R2",
+          "company": "贵州茅台",
+          "period": "报告期",
+          "scope": null,
+          "metric": "风险因素",
+          "evidence_type": "narrative",
+          "required": true,
+          "comparison": false,
+          "target": "@风险"
+        },
+        {
+          "requirement_id": "R3",
+          "company": "中芯国际",
+          "period": "报告期",
+          "scope": null,
+          "metric": "应对措施",
+          "evidence_type": "narrative",
+          "required": true,
+          "comparison": false,
+          "target": "@措施"
+        },
+        {
+          "requirement_id": "R4",
+          "company": "贵州茅台",
+          "period": "报告期",
+          "scope": null,
+          "metric": "应对措施",
+          "evidence_type": "narrative",
+          "required": true,
+          "comparison": false,
+          "target": "@措施"
+        }
+      ]
+    },
+    "8": {
+      "route": "deep_research",
+      "missing": false,
+      "points": [
+        {
+          "requirement_id": "R1",
+          "company": "贵州茅台",
+          "period": "2024",
+          "scope": null,
+          "metric": "经营活动现金流量净额",
+          "evidence_type": "financial_fact",
+          "required": true,
+          "comparison": false,
+          "target": "92463692168.43|36826593268.70"
+        },
+        {
+          "requirement_id": "R2",
+          "company": "贵州茅台",
+          "period": "2024",
+          "scope": null,
+          "metric": "净利润",
+          "evidence_type": "financial_fact",
+          "required": true,
+          "comparison": false,
+          "target": "89334728025.90|76370303842.59"
+        },
+        {
+          "requirement_id": "R3",
+          "company": "贵州茅台",
+          "period": "2024",
+          "scope": null,
+          "metric": "净现比",
+          "evidence_type": "disclosure",
+          "required": true,
+          "comparison": false,
+          "target": "1.04|0.48"
+        },
+        {
+          "requirement_id": "R4",
+          "company": "贵州茅台",
+          "period": "2024",
+          "scope": null,
+          "metric": "管理层讨论与分析",
+          "evidence_type": "narrative",
+          "required": true,
+          "comparison": false,
+          "target": "@现金流原因"
+        }
+      ]
+    },
+    "9": {
+      "route": "deep_research",
+      "missing": false,
+      "points": [
+        {
+          "requirement_id": "R1",
+          "company": "贵州茅台",
+          "period": "2024",
+          "scope": "合并",
+          "metric": "营业收入",
+          "evidence_type": "financial_fact",
+          "required": true,
+          "comparison": false,
+          "target": "170899152276.34"
+        },
+        {
+          "requirement_id": "R2",
+          "company": "贵州茅台",
+          "period": "2023",
+          "scope": "合并",
+          "metric": "营业收入",
+          "evidence_type": "financial_fact",
+          "required": true,
+          "comparison": true,
+          "target": "147693604994.14"
+        },
+        {
+          "requirement_id": "R3",
+          "company": "贵州茅台",
+          "period": "2024",
+          "scope": "合并",
+          "metric": "主营业务",
+          "evidence_type": "narrative",
+          "required": true,
+          "comparison": false,
+          "target": "@收入原因"
+        },
+        {
+          "requirement_id": "R4",
+          "company": "贵州茅台",
+          "period": "2024",
+          "scope": "合并",
+          "metric": "管理层讨论与分析",
+          "evidence_type": "narrative",
+          "required": true,
+          "comparison": false,
+          "target": "@收入原因"
+        }
+      ]
+    },
+    "10": {
+      "route": "deep_research",
+      "missing": false,
+      "points": [
+        {
+          "requirement_id": "R1",
+          "company": "贵州茅台",
+          "period": "2024",
+          "scope": "合并",
+          "metric": "营业收入",
+          "evidence_type": "financial_fact",
+          "required": true,
+          "comparison": false,
+          "target": "170899152276.34"
+        },
+        {
+          "requirement_id": "R2",
+          "company": "贵州茅台",
+          "period": "2024",
+          "scope": "合并",
+          "metric": "营业成本",
+          "evidence_type": "financial_fact",
+          "required": true,
+          "comparison": false,
+          "target": "13789482367.98"
+        },
+        {
+          "requirement_id": "R3",
+          "company": "贵州茅台",
+          "period": "2024",
+          "scope": "合并",
+          "metric": "净利润",
+          "evidence_type": "financial_fact",
+          "required": true,
+          "comparison": false,
+          "target": "89334728025.90"
+        },
+        {
+          "requirement_id": "R4",
+          "company": "贵州茅台",
+          "period": "2024",
+          "scope": "母公司",
+          "metric": "营业收入",
+          "evidence_type": "financial_fact",
+          "required": true,
+          "comparison": false,
+          "target": "94526736836.41"
+        },
+        {
+          "requirement_id": "R5",
+          "company": "贵州茅台",
+          "period": "2024",
+          "scope": "母公司",
+          "metric": "营业成本",
+          "evidence_type": "financial_fact",
+          "required": true,
+          "comparison": false,
+          "target": "14298436245.72"
+        },
+        {
+          "requirement_id": "R6",
+          "company": "贵州茅台",
+          "period": "2024",
+          "scope": "母公司",
+          "metric": "净利润",
+          "evidence_type": "financial_fact",
+          "required": true,
+          "comparison": false,
+          "target": "76370303842.59"
+        }
+      ]
+    },
+    "11": {
+      "route": "deep_research",
+      "missing": true,
+      "points": [
+        {
+          "requirement_id": "R1",
+          "company": "贵州茅台",
+          "period": "报告期",
+          "scope": null,
+          "metric": "风险因素",
+          "evidence_type": "narrative",
+          "required": true,
+          "comparison": false,
+          "target": "@风险"
+        },
+        {
+          "requirement_id": "R2",
+          "company": "贵州茅台",
+          "period": "报告期",
+          "scope": null,
+          "metric": "应对措施",
+          "evidence_type": "narrative",
+          "required": true,
+          "comparison": false,
+          "target": "@措施"
+        }
+      ]
+    },
+    "12": {
+      "route": "deep_research",
+      "missing": true,
+      "points": []
+    },
+    "13": {
+      "route": "fast",
+      "page": 63,
+      "scope": "合并",
+      "metric": "营业收入",
+      "amount": "170899152276.34",
+      "unit": "元",
+      "prior": null,
+      "growth": null
+    },
+    "17": {
+      "route": "fast",
+      "page": 63,
+      "scope": "合并",
+      "metric": "营业收入",
+      "amount": "170899152276.34",
+      "unit": "元",
+      "prior": "147693604994.14",
+      "growth": "15.71"
+    },
+    "14": {
+      "route": "fast",
+      "page": 65,
+      "scope": "母公司",
+      "metric": "营业收入",
+      "amount": "94526736836.41",
+      "unit": "元",
+      "prior": null,
+      "growth": null
+    },
+    "18": {
+      "route": "fast",
+      "page": 65,
+      "scope": "母公司",
+      "metric": "营业收入",
+      "amount": "94526736836.41",
+      "unit": "元",
+      "prior": "81415570788.59",
+      "growth": "16.10"
+    },
+    "15": {
+      "route": "fast",
+      "page": 64,
+      "scope": "合并",
+      "metric": "净利润",
+      "amount": "89334728025.90",
+      "unit": "元",
+      "prior": null,
+      "growth": null
+    },
+    "19": {
+      "route": "fast",
+      "page": 64,
+      "scope": "合并",
+      "metric": "净利润",
+      "amount": "89334728025.90",
+      "unit": "元",
+      "prior": "77521476277.80",
+      "growth": "15.24"
+    },
+    "16": {
+      "route": "fast",
+      "page": 66,
+      "scope": "母公司",
+      "metric": "净利润",
+      "amount": "76370303842.59",
+      "unit": "元",
+      "prior": null,
+      "growth": null
+    },
+    "20": {
+      "route": "fast",
+      "page": 66,
+      "scope": "母公司",
+      "metric": "净利润",
+      "amount": "76370303842.59",
+      "unit": "元",
+      "prior": "64786396951.58",
+      "growth": "17.88"
+    },
+    "21": {
+      "route": "deep_research",
+      "missing": false,
+      "points": [
+        {
+          "requirement_id": "R1",
+          "company": "贵州茅台",
+          "period": "2024",
+          "scope": "合并",
+          "metric": "营业收入",
+          "evidence_type": "financial_fact",
+          "required": true,
+          "comparison": false,
+          "target": "170899152276.34"
+        },
+        {
+          "requirement_id": "R4",
+          "company": "贵州茅台",
+          "period": "2024",
+          "scope": "母公司",
+          "metric": "营业收入",
+          "evidence_type": "financial_fact",
+          "required": true,
+          "comparison": false,
+          "target": "94526736836.41"
+        }
+      ]
+    },
+    "22": {
+      "route": "deep_research",
+      "missing": false,
+      "points": [
+        {
+          "requirement_id": "R3",
+          "company": "中芯国际",
+          "period": "2019",
+          "scope": null,
+          "metric": "存货周转率",
+          "evidence_type": "disclosure",
+          "required": true,
+          "comparison": false,
+          "target": "3.95"
+        },
+        {
+          "requirement_id": "R4",
+          "company": "中芯国际",
+          "period": "2019",
+          "scope": null,
+          "metric": "应收账款周转率",
+          "evidence_type": "disclosure",
+          "required": true,
+          "comparison": false,
+          "target": "7.05"
+        }
+      ]
+    },
+    "23": {
+      "route": "deep_research",
+      "missing": false,
+      "points": [
+        {
+          "requirement_id": "R1",
+          "company": "贵州茅台",
+          "period": "2024",
+          "scope": null,
+          "metric": "经营活动现金流量净额",
+          "evidence_type": "financial_fact",
+          "required": true,
+          "comparison": false,
+          "target": "92463692168.43|36826593268.70"
+        },
+        {
+          "requirement_id": "R4",
+          "company": "贵州茅台",
+          "period": "2024",
+          "scope": null,
+          "metric": "管理层讨论与分析",
+          "evidence_type": "narrative",
+          "required": true,
+          "comparison": false,
+          "target": "@现金流原因"
+        }
+      ]
+    },
+    "24": {
+      "route": "deep_research",
+      "missing": false,
+      "points": [
+        {
+          "requirement_id": "R1",
+          "company": "贵州茅台",
+          "period": "2024",
+          "scope": "合并",
+          "metric": "营业收入",
+          "evidence_type": "financial_fact",
+          "required": true,
+          "comparison": false,
+          "target": "170899152276.34"
+        },
+        {
+          "requirement_id": "R2",
+          "company": "贵州茅台",
+          "period": "2024",
+          "scope": "合并",
+          "metric": "营业成本",
+          "evidence_type": "financial_fact",
+          "required": true,
+          "comparison": false,
+          "target": "13789482367.98"
+        },
+        {
+          "requirement_id": "R3",
+          "company": "贵州茅台",
+          "period": "2024",
+          "scope": "合并",
+          "metric": "净利润",
+          "evidence_type": "financial_fact",
+          "required": true,
+          "comparison": false,
+          "target": "89334728025.90"
+        }
+      ]
+    }
+  }
+}
