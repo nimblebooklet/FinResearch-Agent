@@ -8,6 +8,7 @@
 [![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black)](https://react.dev/)
 [![SQLite](https://img.shields.io/badge/SQLite-local-003B57?logo=sqlite&logoColor=white)](https://www.sqlite.org/)
 [![Tests](https://img.shields.io/badge/tests-619%20pass%20%2B%2013%20skipped-brightgreen)](#测试与评测)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 上传年报或招股书，用自然语言做财报事实查询、确定性财务计算和带原文引用的深度研究。FinResearch-Agent 是一个可在本地运行的全栈项目：**React 研究工作台 + FastAPI/SSE 服务 + LangGraph 单 Agent + 领域 RAG + 四层金融记忆**。
 
@@ -314,7 +315,7 @@ python -m rag.eval.e2e_eval --out rag/eval/results/my_rag_run --workers 2
 - **评测范围有限**：主要使用两份公开财报；长表格、扫描件、OCR、新公司泛化仍是已知限制。深度研究报告的引用与数值由程序复核，但自然语言论证的充分性仍需人工判断。
 - **已知残余**：24 题中 Q2（复杂表格）、Q6（部分比率检索/歧义）、Q9（未标口径的叙述绑定）仍不严格通过；P6 记忆专项 80 题中 C 的唯一失败是既有 RAG 的存货“余额/净额”口径歧义。详见评测文档。
 - **Docker 未在本机实测**：配置文件按标准多阶段构建编写，最终报告如实标记为静态检查；常规本地启动已验证。
-- **许可证**：项目当前未附带 LICENSE 文件；在未由作者选择许可证前，不声明 MIT/Apache 等许可。复用代码前请先联系仓库所有者。
+- **许可证**：MIT License，见 [LICENSE](LICENSE)（Copyright © 2026 nimblebooklet）。
 
 ## 技术参考与致谢
 
